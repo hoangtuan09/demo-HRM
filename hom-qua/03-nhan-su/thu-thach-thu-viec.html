@@ -631,164 +631,26 @@
 </div>
 </div>
 </div>
-<!-- SLIDE-OVER DRAWER MODAL: '+ ĐÁNH GIÁ THỬ THÁCH' (ARCHETYPE D) -->
-<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 flex justify-end transition-opacity duration-200" id="evaluationDrawerBackdrop">
-<div class="w-full max-w-xl h-full bg-surface-container-lowest shadow-2xl flex flex-col justify-between overflow-y-auto" id="evaluationDrawer">
-<!-- Drawer Header -->
-<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between shrink-0 border-b border-surface-container">
-<div class="flex items-center gap-space-sm">
-<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[20px]">rate_review</span>
-</div>
-<div class="flex flex-col">
-<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Phiếu Đánh Giá Thử Thách</h2>
-<span class="font-caption text-caption text-secondary">Quy trình nghiệm thu nhân sự chính thức theo khung năng lực PMC</span>
-</div>
-</div>
-<button class="w-8 h-8 rounded-lg flex items-center justify-center text-secondary hover:bg-surface-container hover:text-on-surface transition-colors" id="btnCloseDrawer" type="button">
-<span class="material-symbols-outlined text-[20px]">close</span>
-</button>
-</div>
-<!-- Drawer Body Content -->
-<div class="p-space-lg flex flex-col gap-space-md">
-<!-- Employee Selected Summary Box -->
-<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-space-md">
-<img class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="Close up professional portrait of Vietnamese male engineer in blue work uniform shirt, crisp high clarity badge photo" src="../shared/img/img-37.jpg"/>
-<div class="flex flex-col min-w-0 flex-1">
-<div class="flex items-center gap-2">
-<span class="font-headline-sm text-headline-sm text-on-surface truncate">Trần Hoài Nam</span>
-<span class="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">NV0284</span>
-</div>
-<span class="font-body-sm text-body-sm text-secondary truncate">Chuyên viên Giám sát Kỹ thuật MEP • Ban QLDA PMC Tower</span>
-</div>
-<button class="text-primary-container hover:underline font-label-sm text-label-sm shrink-0" type="button">Thay đổi</button>
-</div>
-<div class="flex flex-col gap-space-md"><div class="flex items-center gap-2 pt-space-sm"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold whitespace-nowrap">Thông tin nhân sự (tự điền theo mã nhân sự)</span><div class="flex-1 h-px bg-surface-container-high"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Họ tên</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Trần Hoài Nam" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Ngày sinh</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="date" value="1991-08-12" readonly disabled/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Giới tính</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer opacity-70 cursor-not-allowed" disabled><option value="Nam" selected>Nam</option><option value="Nữ">Nữ</option><option value="Khác">Khác</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Đơn vị</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Khối Kỹ thuật &amp; Hạ tầng" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Phòng ban/Dự án</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Ban QLDA PMC Tower" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Bộ phận</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Tổ Cơ điện" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Chức vụ</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Chuyên viên Giám sát Kỹ thuật MEP" readonly/></div></div><div class="flex items-center gap-2 pt-space-sm"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold whitespace-nowrap">Thông tin quá trình thử thách</span><div class="flex-1 h-px bg-surface-container-high"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Từ ngày <span class="text-error">*</span></label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date" value="2026-01-02" required/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Đến ngày <span class="text-error">*</span></label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date" value="2026-03-02" required/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Tình trạng <span class="text-error">*</span></label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Đang thử thách" selected>Đang thử thách</option><option value="Đã hoàn thành">Đã hoàn thành</option><option value="Không hoàn thành">Không hoàn thành</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Đơn vị <span class="text-error">*</span></label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Khối Kỹ thuật &amp; Hạ tầng" selected>Khối Kỹ thuật &amp; Hạ tầng</option><option value="Khối Vận hành &amp; Quản lý Tòa nhà">Khối Vận hành &amp; Quản lý Tòa nhà</option><option value="Khối Quản trị &amp; Hỗ trợ Hội sở">Khối Quản trị &amp; Hỗ trợ Hội sở</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Phòng ban/Dự án <span class="text-error">*</span></label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Ban QLDA PMC Tower" selected>Ban QLDA PMC Tower</option><option value="Phòng Kỹ thuật Điện lạnh">Phòng Kỹ thuật Điện lạnh</option><option value="Ban An ninh &amp; Khách hàng">Ban An ninh &amp; Khách hàng</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Chức vụ <span class="text-error">*</span></label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Chuyên viên Giám sát Kỹ thuật MEP" selected>Chuyên viên Giám sát Kỹ thuật MEP</option><option value="Kỹ sư Cơ điện">Kỹ sư Cơ điện</option><option value="Trưởng ca Vận hành">Trưởng ca Vận hành</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5 md:col-span-2"><label class="font-label-md text-label-md text-on-surface font-medium">Nội dung</label><textarea class="w-full p-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container resize-none" rows="2" maxlength="200" placeholder="Nội dung thử thách (tối đa 200 ký tự)">Thử thách vị trí Chuyên viên Giám sát Kỹ thuật MEP tại Ban QLDA PMC Tower.</textarea></div></div></div><!-- Evaluation Metadata Form -->
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Người đánh giá (Mentor/Manager) *</label>
-<div class="relative">
-<input class="w-full h-[38px] px-3 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface focus:outline-none cursor-default" readonly="" type="text" value="Nguyễn Văn An (Trưởng phòng Kỹ thuật)"/>
-<span class="material-symbols-outlined absolute right-3 top-2.5 text-secondary text-[18px]">lock</span>
-</div>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Kỳ đánh giá *</label>
-<select class="w-full h-[38px] px-3 rounded-lg bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container">
-<option selected="">Đánh giá hết 60 ngày thử việc</option>
-<option>Đánh giá định kỳ 30 ngày</option>
-<option>Đánh giá bất thường / Vượt cấp</option>
-</select>
-</div>
-</div>
-<!-- Evaluation Criteria Matrix (Tiêu chí đánh giá) -->
-<div class="flex flex-col gap-space-sm pt-space-xs">
-<div class="flex items-center justify-between">
-<span class="font-headline-sm text-headline-sm text-on-surface">Tiêu chí đánh giá năng lực</span>
-<span class="font-caption text-caption text-secondary">Thang điểm 1 - 5 (Chuẩn hóa)</span>
-</div>
-<div class="space-y-3 bg-surface-container-lowest p-space-md rounded-xl border border-surface-container">
-<!-- Criterion 1 -->
-<div class="flex flex-col gap-1.5">
-<div class="flex items-center justify-between font-body-sm text-body-sm">
-<span class="text-on-surface font-medium">1. Năng lực chuyên môn &amp; Xử lý sự cố</span>
-<span class="font-mono-num text-primary-container font-semibold">4.5 / 5.0</span>
-</div>
-<div class="flex items-center gap-3">
-<input class="w-full h-1.5 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary-container" max="5" min="1" step="0.5" type="range" value="4.5"/>
-<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary shrink-0">Rất tốt</span>
-</div>
-</div>
-<!-- Criterion 2 -->
-<div class="flex flex-col gap-1.5">
-<div class="flex items-center justify-between font-body-sm text-body-sm">
-<span class="text-on-surface font-medium">2. Ý thức kỷ luật, Tuân thủ an toàn</span>
-<span class="font-mono-num text-primary-container font-semibold">5.0 / 5.0</span>
-</div>
-<div class="flex items-center gap-3">
-<input class="w-full h-1.5 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary-container" max="5" min="1" step="0.5" type="range" value="5"/>
-<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary shrink-0">Xuất sắc</span>
-</div>
-</div>
-<!-- Criterion 3 -->
-<div class="flex flex-col gap-1.5">
-<div class="flex items-center justify-between font-body-sm text-body-sm">
-<span class="text-on-surface font-medium">3. Tinh thần phối hợp &amp; Giao tiếp đội ngũ</span>
-<span class="font-mono-num text-primary-container font-semibold">4.0 / 5.0</span>
-</div>
-<div class="flex items-center gap-3">
-<input class="w-full h-1.5 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary-container" max="5" min="1" step="0.5" type="range" value="4"/>
-<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-secondary shrink-0">Tốt</span>
-</div>
-</div>
-<!-- Aggregate Score Result Banner -->
-<div class="mt-2 p-space-sm rounded-lg bg-secondary-fixed/50 flex items-center justify-between">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary-container text-[20px]">stars</span>
-<span class="font-body-md-medium text-body-md-medium text-on-secondary-fixed">Điểm tổng kết:</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="font-display text-display text-primary-container font-bold leading-none">4.6</span>
-<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold">Loại Xuất sắc</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Decision Radio Selection (Kết luận *) -->
-<div class="flex flex-col gap-space-xs pt-space-xs">
-<label class="font-headline-sm text-headline-sm text-on-surface">Kết luận của Hội đồng đánh giá *</label>
-<div class="grid grid-cols-1 gap-2">
-<!-- Option 1 -->
-<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
-<input checked="" class="mt-1 w-4 h-4 text-primary-container focus:ring-primary cursor-pointer" name="probation_result" type="radio"/>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium text-on-surface font-semibold">Ký Hợp đồng lao động chính thức (Thời hạn 12 tháng)</span>
-<span class="font-caption text-caption text-secondary">Đạt đầy đủ các tiêu chuẩn chuyên môn và văn hóa doanh nghiệp PMC.</span>
-</div>
-</label>
-<!-- Option 2 -->
-<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
-<input class="mt-1 w-4 h-4 text-primary-container focus:ring-primary cursor-pointer" name="probation_result" type="radio"/>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium text-on-surface font-semibold">Đề xuất gia hạn thời gian thử thách thêm 30 ngày</span>
-<span class="font-caption text-caption text-secondary">Cần thêm thời gian bồi dưỡng chứng chỉ an toàn thi công dự án đặc thù.</span>
-</div>
-</label>
-<!-- Option 3 -->
-<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
-<input class="mt-1 w-4 h-4 text-primary-container focus:ring-primary cursor-pointer" name="probation_result" type="radio"/>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium text-on-surface font-semibold text-error">Chấm dứt thử việc &amp; Không tiếp nhận</span>
-<span class="font-caption text-caption text-secondary">Không đáp ứng năng lực định biên vị trí sau kỳ thử việc.</span>
-</div>
-</label>
-</div>
-</div>
-<!-- Note / Comment Text Area -->
-<div class="flex flex-col gap-1.5">
-<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Đánh giá (ghi chú &amp; nhận xét chi tiết từ Trưởng bộ phận)</label>
-<textarea class="w-full p-3 rounded-lg bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Nhập tóm tắt ưu điểm, hạn chế và định hướng phát triển nhân sự trong giai đoạn chính thức..." rows="3">Nhân sự nắm bắt nghiệp vụ hiện trường nhanh, tác phong an toàn kỹ thuật chỉn chu. Có khả năng đọc bản vẽ cơ điện phức tạp và làm việc nhóm hòa đồng. Đề xuất giữ nguyên mức lương thỏa thuận và chuyển diện nhân viên chính thức từ 16/02/2026.</textarea>
-</div>
-</div>
-<div class="flex flex-col gap-space-md"><div class="flex items-center gap-2 pt-space-sm"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold whitespace-nowrap">In phiếu thử thách</span><div class="flex-1 h-px bg-surface-container-high"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Mẫu in</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Phiếu thử thách - Mẫu 01" selected>Phiếu thử thách - Mẫu 01</option><option value="Phiếu thử thách - Mẫu 02">Phiếu thử thách - Mẫu 02</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex items-end"><button class="h-[38px] px-4 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md rounded-lg transition-colors flex items-center gap-1.5" onclick="alert('Vui lòng lưu phiếu trước khi in!')" type="button"><span class="material-symbols-outlined text-[18px]">print</span><span>In dữ liệu</span></button></div></div></div><!-- Drawer Footer Actions -->
-<div class="p-space-md bg-surface-container-low border-t border-surface-container flex items-center justify-between shrink-0">
-<button class="text-secondary hover:text-on-surface font-label-md text-label-md flex items-center gap-1.5" type="button">
-<span class="material-symbols-outlined text-[18px]">attachment</span>
-<span>Đính kèm biểu mẫu (PDF)</span>
-</button>
-<div class="flex items-center gap-space-sm">
-<button class="h-[38px] px-space-md rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors" id="btnCancelDrawer" type="button">
-            Hủy bỏ
-          </button>
-<button class="h-[38px] px-space-md rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:opacity-95 shadow-md flex items-center gap-1.5" type="button">
-<span class="material-symbols-outlined text-[18px]">save</span>
-<span>Lưu đánh giá</span>
-</button>
-</div>
-</div>
-</div>
-</div>
-</div>
+<style id="qdf-css">
+#qdForm .qdf-pill{display:inline-block;background:#1967B2;color:#fff;font-size:11px;font-weight:600;border-radius:999px;padding:1px 9px;margin-bottom:3px}
+#qdForm .qdf-c{width:100%;height:38px;padding:0 12px;border-radius:8px;background:#F1F5F9;border:1px solid transparent;font-size:14px;color:#0F172A;outline:none}
+#qdForm .qdf-c:focus{box-shadow:0 0 0 3px rgba(25,103,178,.18);background:#fff;border-color:#1967B2}
+#qdForm .qdf-c[readonly]{background:#E8EDF3;color:#475569}
+#qdForm textarea.qdf-c{height:auto;min-height:70px;padding:8px 12px;resize:vertical}
+#qdForm .qdf-l{display:block;font-size:12.5px;font-weight:600;color:#475569;margin-bottom:4px}
+#qdForm .qdf-sec{display:flex;align-items:center;gap:12px;margin:18px 0 12px;font-weight:700;font-size:14px;color:#0F172A}
+#qdForm .qdf-sec:before,#qdForm .qdf-sec:after{content:'';flex:1;border-top:1px solid #DCE3EC}
+#qdForm .qdf-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px 14px}
+#qdForm .qdf-btn{height:38px;padding:0 16px;border-radius:8px;font-weight:600;font-size:13.5px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;border:0}
+</style>
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-inverse-surface/40 backdrop-blur-sm p-4" id="qdForm" data-pmc-modal>
+<div class="bg-surface-container-lowest w-full max-w-4xl max-h-[94vh] rounded-2xl shadow-xl overflow-hidden flex flex-col">
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between shrink-0"><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold uppercase">Thử thách</h3><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-secondary hover:bg-surface-container" onclick="pmcClose('qdForm')"><span class="material-symbols-outlined text-[20px]">close</span></button></div>
+<div class="p-space-lg overflow-y-auto" id="qdfBody"></div>
+<div class="px-space-lg py-space-md border-t border-surface-container flex items-center justify-between flex-wrap gap-3 shrink-0">
+<div><label class="qdf-l" style="margin:0">Mẫu in</label><select class="qdf-c" style="width:220px"><option>ThuThach</option></select></div>
+<div class="flex items-center gap-2"><button type="button" class="qdf-btn" style="background:#1967B2;color:#fff" onclick="pmcClose('qdForm')"><span class="material-symbols-outlined text-[18px]">save</span>Lưu dữ liệu</button><button type="button" class="qdf-btn" style="background:#64748B;color:#fff"><span class="material-symbols-outlined text-[18px]">print</span>In dữ liệu</button><button type="button" class="qdf-btn" style="background:#E5E7EB;color:#334155" onclick="pmcClose('qdForm')"><span class="material-symbols-outlined text-[18px]">undo</span>Thoát</button></div></div>
+</div></div>
 <script>
   // Simple Drawer toggle behavior
   const drawerBackdrop = document.getElementById('evaluationDrawerBackdrop');
@@ -828,4 +690,39 @@ function pmcClose(id){var m=document.getElementById(id);if(m){m.classList.add('h
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){document.querySelectorAll('[data-pmc-modal]').forEach(function(m){pmcClose(m.id)})}});
 function pmcBind(sel,id){document.querySelectorAll(sel).forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();pmcOpen(id)})})}
 </script>
-<!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>
+<script>
+(function(){
+var TOAN='Toàn bộ...';
+function e(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function lab(t,req){return '<label class="qdf-l">'+e(t)+(req?' <span style="color:#DC2626">*</span>':'')+'</label>'}
+function sel(t,req,span,opts){opts=opts||[TOAN];return '<div style="grid-column:span '+span+'">'+lab(t,req)+'<select class="qdf-c">'+opts.map(function(o){return '<option>'+e(o)+'</option>'}).join('')+'</select></div>'}
+function dt0(t,req,span){return '<div style="grid-column:span '+span+'">'+lab(t,req)+'<input class="qdf-c" placeholder="dd/mm/yyyy"/></div>'}
+function ta(t,span,rows){return '<div style="grid-column:span '+span+'">'+lab(t)+'<textarea class="qdf-c" rows="'+(rows||3)+'"></textarea></div>'}
+function sec(t){return '<div class="qdf-sec">'+e(t)+'</div>'}
+function grid(x){return '<div class="qdf-grid">'+x+'</div>'}
+function pill(t,req,inner,span){return '<div style="grid-column:span '+span+'"><span class="qdf-pill">'+e(t)+(req?' <span style="color:#fecaca">*</span>':'')+'</span>'+inner+'</div>'}
+function head(){
+ var ro='<input class="qdf-c" readonly/>';
+ var s1='<select class="qdf-c"><option>'+TOAN+'</option></select>';
+ return '<div style="background:#EEF5FC;border:1px solid #DCE9F6;border-radius:12px;padding:14px"><div style="display:flex;gap:16px;align-items:stretch"><div style="flex:1;min-width:0"><div class="qdf-grid">'
+ +pill('Mã nhân sự',true,'<div style="position:relative"><input class="qdf-c" style="background:#fff;padding-right:34px"/><span class="material-symbols-outlined" style="position:absolute;right:8px;top:8px;font-size:20px;color:#94A3B8">search</span></div>',5)
+ +pill('Họ tên',false,ro,7)
+ +pill('Ngày sinh',false,ro,5)
+ +pill('Giới tính',false,'<select class="qdf-c"><option>Nam</option><option>Nữ</option></select>',3)
+ +pill('Đơn vị',false,s1,4)
+ +pill('Phòng ban/Dự án',false,s1,5)
+ +pill('Bộ phận',false,s1,3)
+ +pill('Chức vụ',false,s1,4)
+ +'</div></div><div style="width:130px;flex:0 0 130px;background:#fff;border:1px solid #DCE3EC;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#CBD5E1"><span class="material-symbols-outlined" style="font-size:56px">no_photography</span></div></div></div>';
+}
+var BODY = sec('Thông tin quá trình thử thách')+grid(dt0('Từ ngày',true,4)+dt0('Đến ngày',true,4)+sel('Tình trạng',true,4,['Đang thử thách','Đã hoàn thành','Không hoàn thành'])+sel('Đơn vị',true,4)+sel('Phòng ban/Dự án',true,4)+sel('Chức vụ',true,4)+ta('Nội dung',12,3)+ta('Đánh giá',12,3));
+window.qdOpen=function(){document.getElementById('qdfBody').innerHTML=head()+BODY;pmcOpen('qdForm');};
+document.addEventListener('click',function(ev){
+ var b=ev.target.closest&&ev.target.closest('button,a');if(!b)return;
+ var oc=b.getAttribute('onclick')||'';var tr=b.closest&&b.closest('tr');
+ var ic=b.querySelector&&b.querySelector('.material-symbols-outlined');var t=ic?ic.textContent.trim():'';
+ var hit=b.id==='btnOpenEvaluateModal'||oc.indexOf("decisionDrawer').classList.remove")>-1||(tr&&(t==='edit'||t==='visibility'));
+ if(hit){ev.preventDefault();ev.stopPropagation();window.qdOpen();}
+},true);
+})();
+</script><!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>

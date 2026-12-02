@@ -554,112 +554,27 @@
 </div>
 </div>
 <!-- Off-canvas Drawer / Modal: Tạo quyết định nghỉ việc -->
-<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 hidden transition-opacity" id="drawerBackdrop" onclick="document.getElementById('decisionDrawer').classList.add('translate-x-full'); document.getElementById('drawerBackdrop').classList.add('hidden');"></div>
-<div class="fixed top-0 right-0 h-full w-full max-w-[560px] bg-surface-container-lowest shadow-2xl z-50 flex flex-col transform translate-x-full transition-transform duration-300 ease-in-out" id="decisionDrawer">
-<!-- Drawer Header -->
-<div class="h-16 px-space-lg flex items-center justify-between border-b border-surface-container shrink-0">
-<div class="flex items-center gap-3">
-<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
-<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
-</div>
-<div>
-<h2 class="font-headline-sm text-headline-sm text-on-surface">Tạo quyết định nghỉ việc</h2>
-<p class="font-caption text-caption text-secondary">Quy trình ban hành QĐ chấm dứt HĐLĐ chuẩn</p>
-</div>
-</div>
-<button class="w-8 h-8 rounded-full flex items-center justify-center text-secondary hover:bg-surface-container-low hover:text-on-surface transition-colors" onclick="document.getElementById('decisionDrawer').classList.add('translate-x-full'); document.getElementById('drawerBackdrop').classList.add('hidden');" type="button">
-<span class="material-symbols-outlined text-[20px]">close</span>
-</button>
-</div>
-<!-- Drawer Body / Form Fields -->
-<div class="flex-1 overflow-y-auto p-space-lg flex flex-col gap-5">
-<!-- Target Personnel Picker -->
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Nhân sự áp dụng <span class="text-error">*</span></label>
-<div class="relative">
-<select class="w-full h-[40px] px-3.5 pr-9 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container appearance-none">
-<option value="NV0142">NV0142 - Trần Hoàng Long (Kỹ sư Cơ điện BMS)</option>
-<option value="NV0198">NV0198 - Vũ Thị Mai Anh (Chuyên viên C&amp;B Cao cấp)</option>
-<option value="NV0310">NV0310 - Đỗ Hồng Quân (Nhân viên CSKH)</option>
-</select>
-<span class="material-symbols-outlined absolute right-3 top-2.5 text-secondary text-[20px] pointer-events-none">expand_more</span>
-</div>
-</div>
-<div class="flex flex-col gap-space-md"><div class="flex items-center gap-2 pt-space-sm"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold whitespace-nowrap">Thông tin nhân sự (tự điền theo mã nhân sự)</span><div class="flex-1 h-px bg-surface-container-high"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Họ tên</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Trần Hoàng Long" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Ngày sinh</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="date" value="1992-05-20" readonly disabled/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Giới tính</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer opacity-70 cursor-not-allowed" disabled><option value="Nam" selected>Nam</option><option value="Nữ">Nữ</option><option value="Khác">Khác</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Đơn vị</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Khối Kỹ thuật &amp; Hạ tầng" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Phòng ban/Dự án</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Ban QL Tòa nhà Keangnam" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Bộ phận</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Tổ Cơ điện BMS" readonly/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Chức vụ</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all opacity-70 cursor-not-allowed" type="text" value="Kỹ sư Cơ điện BMS" readonly/></div></div><div class="flex items-center gap-2 pt-space-sm"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold whitespace-nowrap">Thông tin nghỉ việc</span><div class="flex-1 h-px bg-surface-container-high"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Loại quyết định <span class="text-error">*</span></label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Thôi việc / Chấm dứt HĐLĐ" selected>Thôi việc / Chấm dứt HĐLĐ</option><option value="Nghỉ việc theo nguyện vọng">Nghỉ việc theo nguyện vọng</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Ngày viết đơn <span class="text-error">*</span></label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date" value="2026-01-30" required/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Ngày làm việc cuối <span class="text-error">*</span></label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date" value="2026-02-27" required/></div></div></div><!-- Date Fields Split -->
-<div class="grid grid-cols-2 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Ngày nghỉ chính thức <span class="text-error">*</span></label>
-<div class="relative">
-<input class="w-full h-[40px] px-3.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container" type="date" value="2026-02-28"/>
-</div>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Ngày ký quyết định <span class="text-error">*</span></label>
-<div class="relative">
-<input class="w-full h-[40px] px-3.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container" type="date" value="2026-02-20"/>
-</div>
-</div>
-</div>
-<!-- Termination Reason -->
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Lý do chấm dứt HĐLĐ <span class="text-error">*</span></label>
-<div class="relative">
-<select class="w-full h-[40px] px-3.5 pr-9 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container appearance-none">
-<option value="1">Đơn phương chấm dứt HĐLĐ theo nguyện vọng cá nhân</option>
-<option value="2">Hai bên thỏa thuận chấm dứt HĐLĐ (Khoản 3, Điều 34 BLLĐ)</option>
-<option value="3">Hết hạn hợp đồng lao động không tiếp tục gia hạn</option>
-<option value="4">Người lao động đủ điều kiện hưởng lương hưu</option>
-</select>
-<span class="material-symbols-outlined absolute right-3 top-2.5 text-secondary text-[20px] pointer-events-none">expand_more</span>
-</div>
-</div>
-<!-- Decision Code & Signer -->
-<div class="grid grid-cols-2 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Số quyết định thôi việc <span class="text-error">*</span></label>
-<input class="w-full h-[40px] px-3.5 rounded-lg bg-surface-container-low font-mono-num text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container" type="text" value="21/QĐ-TV-2026/PMC"/>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Người ký duyệt <span class="text-error">*</span></label>
-<input class="w-full h-[40px] px-3.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container" type="text" value="Nguyễn Văn An (Tổng Giám Đốc)"/>
-</div>
-</div>
-<!-- Financial Clearance & Asset Handover Check -->
-<div class="p-4 rounded-xl bg-surface-container-low/60 flex flex-col gap-3">
-<span class="font-label-md text-label-md font-semibold text-on-surface">Xác nhận chế độ tài chính &amp; Bàn giao</span>
-<label class="flex items-start gap-3 cursor-pointer">
-<input checked="" class="w-4 h-4 mt-0.5 rounded accent-primary cursor-pointer shrink-0" type="checkbox"/>
-<div class="flex flex-col">
-<span class="font-body-md text-body-md text-on-surface">Thanh toán chế độ trợ cấp thôi việc &amp; phép tồn</span>
-<span class="font-caption text-caption text-secondary">Chi trả cùng kỳ lương tháng 02/2026 (Còn 3.5 ngày phép năm)</span>
-</div>
-</label>
-<label class="flex items-start gap-3 cursor-pointer">
-<input checked="" class="w-4 h-4 mt-0.5 rounded accent-primary cursor-pointer shrink-0" type="checkbox"/>
-<div class="flex flex-col">
-<span class="font-body-md text-body-md text-on-surface">Xác nhận thu hồi tài sản &amp; đóng tài khoản</span>
-<span class="font-caption text-caption text-secondary">Đã thu hồi Laptop, thẻ tòa nhà và ngắt quyền email hệ thống</span>
-</div>
-</label>
-</div>
-<div class="flex flex-col gap-space-md"><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5 md:col-span-2"><label class="font-label-md text-label-md text-on-surface font-medium">Lý do</label><textarea class="w-full p-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container resize-none" rows="2" maxlength="200">Chuyển công tác về quê gần gia đình, đã trao đổi và bàn giao công việc cho đồng nghiệp.</textarea></div><div class="flex flex-col gap-1.5 md:col-span-2"><label class="font-label-md text-label-md text-on-surface font-medium">Mô tả</label><textarea class="w-full p-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container resize-none" rows="2" maxlength="200" placeholder="Mô tả thêm (tối đa 200 ký tự)"></textarea></div></div></div><!-- Additional Notes -->
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md font-semibold text-on-surface">Ghi chú</label>
-<textarea class="w-full p-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none focus:ring-2 focus:ring-primary-container resize-none" placeholder="Nhập các điều khoản bàn giao dự án đặc thù hoặc lưu ý trả sổ BHXH..." rows="3"></textarea>
-</div>
-</div>
-<div class="flex flex-col gap-space-md"><div class="flex items-center gap-2 pt-space-sm"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold whitespace-nowrap">In quyết định</span><div class="flex-1 h-px bg-surface-container-high"></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Mẫu in</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Quyết định thôi việc - Mẫu 01" selected>Quyết định thôi việc - Mẫu 01</option><option value="Quyết định thôi việc - Mẫu 02">Quyết định thôi việc - Mẫu 02</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex items-end"><button class="h-[38px] px-4 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md rounded-lg transition-colors flex items-center gap-1.5" type="button"><span class="material-symbols-outlined text-[18px]">print</span><span>In dữ liệu</span></button></div></div></div><!-- Drawer Footer Actions -->
-<div class="p-space-lg border-t border-surface-container flex items-center justify-end gap-3 shrink-0">
-<button class="px-4 h-[38px] rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors" onclick="document.getElementById('decisionDrawer').classList.add('translate-x-full'); document.getElementById('drawerBackdrop').classList.add('hidden');" type="button">
-        Hủy
-      </button>
-<button class="px-4 h-[38px] rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-2" onclick="document.getElementById('decisionDrawer').classList.add('translate-x-full'); document.getElementById('drawerBackdrop').classList.add('hidden');" type="button">
-<span class="material-symbols-outlined text-[18px]">verified</span>
-<span>Lưu &amp; Ban hành quyết định</span>
-</button>
-</div>
-</div>
-</div><!--PMC-ADD-START-->
+<style id="qdf-css">
+#qdForm .qdf-pill{display:inline-block;background:#1967B2;color:#fff;font-size:11px;font-weight:600;border-radius:999px;padding:1px 9px;margin-bottom:3px}
+#qdForm .qdf-c{width:100%;height:38px;padding:0 12px;border-radius:8px;background:#F1F5F9;border:1px solid transparent;font-size:14px;color:#0F172A;outline:none}
+#qdForm .qdf-c:focus{box-shadow:0 0 0 3px rgba(25,103,178,.18);background:#fff;border-color:#1967B2}
+#qdForm .qdf-c[readonly]{background:#E8EDF3;color:#475569}
+#qdForm textarea.qdf-c{height:auto;min-height:70px;padding:8px 12px;resize:vertical}
+#qdForm .qdf-l{display:block;font-size:12.5px;font-weight:600;color:#475569;margin-bottom:4px}
+#qdForm .qdf-sec{display:flex;align-items:center;gap:12px;margin:18px 0 12px;font-weight:700;font-size:14px;color:#0F172A}
+#qdForm .qdf-sec:before,#qdForm .qdf-sec:after{content:'';flex:1;border-top:1px solid #DCE3EC}
+#qdForm .qdf-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px 14px}
+#qdForm .qdf-btn{height:38px;padding:0 16px;border-radius:8px;font-weight:600;font-size:13.5px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;border:0}
+</style>
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-inverse-surface/40 backdrop-blur-sm p-4" id="qdForm" data-pmc-modal>
+<div class="bg-surface-container-lowest w-full max-w-3xl max-h-[94vh] rounded-2xl shadow-xl overflow-hidden flex flex-col">
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between shrink-0"><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold uppercase">Nghỉ việc</h3><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-secondary hover:bg-surface-container" onclick="pmcClose('qdForm')"><span class="material-symbols-outlined text-[20px]">close</span></button></div>
+<div class="p-space-lg overflow-y-auto" id="qdfBody"></div>
+<div class="px-space-lg py-space-md border-t border-surface-container flex items-center justify-between flex-wrap gap-3 shrink-0">
+<div></div>
+<div class="flex items-center gap-2"><button type="button" class="qdf-btn" style="background:#1967B2;color:#fff" onclick="pmcClose('qdForm')"><span class="material-symbols-outlined text-[18px]">save</span>Lưu dữ liệu</button><button type="button" class="qdf-btn" style="background:#E5E7EB;color:#334155" onclick="pmcClose('qdForm')"><span class="material-symbols-outlined text-[18px]">undo</span>Thoát</button></div></div>
+</div></div>
+<!--PMC-ADD-START-->
 
 <script>
 function pmcOpen(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');m.classList.add('flex');}}
@@ -667,4 +582,39 @@ function pmcClose(id){var m=document.getElementById(id);if(m){m.classList.add('h
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){document.querySelectorAll('[data-pmc-modal]').forEach(function(m){pmcClose(m.id)})}});
 function pmcBind(sel,id){document.querySelectorAll(sel).forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();pmcOpen(id)})})}
 </script>
-<!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>
+<script>
+(function(){
+var TOAN='Toàn bộ...';
+function e(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function lab(t,req){return '<label class="qdf-l">'+e(t)+(req?' <span style="color:#DC2626">*</span>':'')+'</label>'}
+function sel(t,req,span,opts){opts=opts||[TOAN];return '<div style="grid-column:span '+span+'">'+lab(t,req)+'<select class="qdf-c">'+opts.map(function(o){return '<option>'+e(o)+'</option>'}).join('')+'</select></div>'}
+function dt0(t,req,span){return '<div style="grid-column:span '+span+'">'+lab(t,req)+'<input class="qdf-c" placeholder="dd/mm/yyyy"/></div>'}
+function ta(t,span,rows){return '<div style="grid-column:span '+span+'">'+lab(t)+'<textarea class="qdf-c" rows="'+(rows||3)+'"></textarea></div>'}
+function sec(t){return '<div class="qdf-sec">'+e(t)+'</div>'}
+function grid(x){return '<div class="qdf-grid">'+x+'</div>'}
+function pill(t,req,inner,span){return '<div style="grid-column:span '+span+'"><span class="qdf-pill">'+e(t)+(req?' <span style="color:#fecaca">*</span>':'')+'</span>'+inner+'</div>'}
+function head(){
+ var ro='<input class="qdf-c" readonly/>';
+ var s1='<select class="qdf-c"><option>'+TOAN+'</option></select>';
+ return '<div style="background:#EEF5FC;border:1px solid #DCE9F6;border-radius:12px;padding:14px"><div style="display:flex;gap:16px;align-items:stretch"><div style="flex:1;min-width:0"><div class="qdf-grid">'
+ +pill('Mã nhân sự',true,'<div style="position:relative"><input class="qdf-c" style="background:#fff;padding-right:34px"/><span class="material-symbols-outlined" style="position:absolute;right:8px;top:8px;font-size:20px;color:#94A3B8">search</span></div>',5)
+ +pill('Họ tên',false,ro,7)
+ +pill('Ngày sinh',false,ro,5)
+ +pill('Giới tính',false,'<select class="qdf-c"><option>Nam</option><option>Nữ</option></select>',3)
+ +pill('Đơn vị',false,s1,4)
+ +pill('Phòng ban/Dự án',false,s1,5)
+ +pill('Bộ phận',false,s1,3)
+ +pill('Chức vụ',false,s1,4)
+ +'</div></div><div style="width:130px;flex:0 0 130px;background:#fff;border:1px solid #DCE3EC;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#CBD5E1"><span class="material-symbols-outlined" style="font-size:56px">no_photography</span></div></div></div>';
+}
+var BODY = sec('Thông tin nghỉ việc')+grid(dt0('Ngày viết đơn',true,5)+dt0('Ngày nghỉ',true,5)+ta('Lý do',12,3)+ta('Mô tả',12,3));
+window.qdOpen=function(){document.getElementById('qdfBody').innerHTML=head()+BODY;pmcOpen('qdForm');};
+document.addEventListener('click',function(ev){
+ var b=ev.target.closest&&ev.target.closest('button,a');if(!b)return;
+ var oc=b.getAttribute('onclick')||'';var tr=b.closest&&b.closest('tr');
+ var ic=b.querySelector&&b.querySelector('.material-symbols-outlined');var t=ic?ic.textContent.trim():'';
+ var hit=b.id==='btnOpenEvaluateModal'||oc.indexOf("decisionDrawer').classList.remove")>-1||(tr&&(t==='edit'||t==='visibility'));
+ if(hit){ev.preventDefault();ev.stopPropagation();window.qdOpen();}
+},true);
+})();
+</script><!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>
