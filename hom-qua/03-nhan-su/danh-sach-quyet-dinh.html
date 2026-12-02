@@ -274,7 +274,7 @@ document.addEventListener('click',function(ev){
 window.qdlCur='all';
 window.qdlFilter=function(k){window.qdlCur=k;
  document.querySelectorAll('#qdlBody tr').forEach(function(r){r.style.display=(k==='all'||r.getAttribute('data-qdt')===k)?'':'none'});
- var s=document.getElementById('qdlLoai');if(s&&s.value!==k)s.value=k;
+ var s=document.getElementById('qdlLoai');if(s&&s.value!==k)s.value=k;var w=s&&s.closest('.flex-col');if(w)w.style.display=(k==='all')?'':'none';
  var t={"dd":"Quyết định điều động","nv":"Quyết định nghỉ việc, nghỉ hưu","bn":"Quyết định bổ nhiệm, miễn nhiệm","dcl":"Quyết định điều chỉnh lương","kt":"Quyết định khen thưởng","kl":"Quyết định kỷ luật","nsld":"Quyết định thưởng NSLD"};
  var el=document.querySelector('h1');if(el)el.textContent=(k==='all')?'Danh sách quyết định':t[k];
  var hide=(k==='nv'||k==='kt'||k==='nsld')?false:false;

@@ -78,10 +78,10 @@
         L('Nhân sự nghỉ việc', '03-nhan-su/nghi-viec-ban-giao.html')
       ], 'description'),
       P('Hợp đồng lao động', [
-        L('Hợp đồng thử việc', '03-nhan-su/hop-dong-lao-dong.html'),
-        L('Hợp đồng thời hạn', '03-nhan-su/hop-dong-lao-dong.html'),
-        L('Hợp đồng không thời hạn', '03-nhan-su/hop-dong-lao-dong.html'),
-        L('Phụ lục hợp đồng', '03-nhan-su/hop-dong-lao-dong.html')
+        L('Hợp đồng thử việc', '03-nhan-su/hop-dong-lao-dong.html#tv'),
+        L('Hợp đồng thời hạn', '03-nhan-su/hop-dong-lao-dong.html#th'),
+        L('Hợp đồng không thời hạn', '03-nhan-su/hop-dong-lao-dong.html#kth'),
+        L('Phụ lục hợp đồng', '03-nhan-su/hop-dong-lao-dong.html#pl')
       ], 'contact_page'),
       P('Đơn xin nghỉ', [
         L('Đăng ký nghỉ', '04-cham-cong/dang-ky-nghi-phep.html'),
@@ -190,7 +190,7 @@
       if (curPath.slice(-file.length) !== file) continue;
       if (!frag) return true;
       var cur = (location.hash || '').slice(1);
-      if (frag === cur || (!cur && frag === 'dd')) return true;
+      if (frag === cur || (!cur && (frag === 'dd' || frag === 'tv'))) return true;
     }
     return false;
   }
