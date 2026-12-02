@@ -68,13 +68,13 @@
       L('Tra cứu', '03-nhan-su/danh-sach-nhan-su.html', ['03-nhan-su/ho-so-nhan-su-A-ly-lich.html', '03-nhan-su/ho-so-nhan-su-B-tab-doc-tuong-tac.html', '03-nhan-su/ho-so-nhan-su-C-all-in-one.html'], 'search'),
       P('Quyết định', [
         L('Thử thách', '03-nhan-su/thu-thach-thu-viec.html'),
-        L('QĐ nghỉ việc, nghỉ hưu', '03-nhan-su/danh-sach-quyet-dinh.html'),
-        L('Quyết định điều chuyển', '03-nhan-su/danh-sach-quyet-dinh.html'),
-        L('QĐ bổ nhiệm, miễn nhiệm', '03-nhan-su/danh-sach-quyet-dinh.html'),
-        L('Quyết định điều chỉnh lương', '03-nhan-su/danh-sach-quyet-dinh.html'),
-        L('Quyết định khen thưởng', '03-nhan-su/danh-sach-quyet-dinh.html'),
-        L('Quyết định kỷ luật', '03-nhan-su/danh-sach-quyet-dinh.html'),
-        L('Quyết định thưởng NSLD', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('QĐ nghỉ việc, nghỉ hưu', '03-nhan-su/danh-sach-quyet-dinh.html#nv'),
+        L('Quyết định điều chuyển', '03-nhan-su/danh-sach-quyet-dinh.html#dd'),
+        L('QĐ bổ nhiệm, miễn nhiệm', '03-nhan-su/danh-sach-quyet-dinh.html#bn'),
+        L('Quyết định điều chỉnh lương', '03-nhan-su/danh-sach-quyet-dinh.html#dcl'),
+        L('Quyết định khen thưởng', '03-nhan-su/danh-sach-quyet-dinh.html#kt'),
+        L('Quyết định kỷ luật', '03-nhan-su/danh-sach-quyet-dinh.html#kl'),
+        L('Quyết định thưởng NSLD', '03-nhan-su/danh-sach-quyet-dinh.html#nsld'),
         L('Nhân sự nghỉ việc', '03-nhan-su/nghi-viec-ban-giao.html')
       ], 'description'),
       P('Hợp đồng lao động', [
@@ -184,9 +184,18 @@
   var curPath = decodeURIComponent(location.pathname).replace(/\\/g, '/');
   function matches(it) {
     var all = [it.p].concat(it.alt || []);
-    for (var i = 0; i < all.length; i++) { if (all[i] && curPath.slice(-all[i].length) === all[i]) return true; }
+    for (var i = 0; i < all.length; i++) {
+      if (!all[i]) continue;
+      var parts = all[i].split('#'), file = parts[0], frag = parts[1];
+      if (curPath.slice(-file.length) !== file) continue;
+      if (!frag) return true;
+      var cur = (location.hash || '').slice(1);
+      if (frag === cur || (!cur && frag === 'dd')) return true;
+    }
     return false;
   }
+
+  window.addEventListener('hashchange', function () { location.reload(); });
 
   function ensureFonts() {
     function add(href) {

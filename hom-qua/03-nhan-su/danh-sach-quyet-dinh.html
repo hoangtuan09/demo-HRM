@@ -39,687 +39,125 @@
 </button>
 </div>
 </div>
-<!-- KPI SUMMARY CARDS -->
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md mb-space-lg">
-<!-- Card 1 -->
-<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-primary-fixed/30 -z-0 pointer-events-none group-hover:scale-125 transition-transform duration-300"></div>
-<div class="flex items-center justify-between mb-space-xs relative z-10">
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Quyết định ban hành 2026</span>
-<div class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[20px]">assignment</span>
-</div>
-</div>
-<div class="flex items-baseline gap-space-sm mb-1 relative z-10">
-<span class="font-display text-display text-on-surface">142</span>
-<span class="font-mono-num text-[15px] text-on-surface-variant font-medium">QĐ</span>
-</div>
-<div class="flex items-center gap-1.5 font-caption text-caption text-[#16A34A] relative z-10">
-<span class="material-symbols-outlined text-[14px]">trending_up</span>
-<span class="font-medium">+18 QĐ</span>
-<span class="text-secondary">so với cùng kỳ 2025</span>
-</div>
-</div>
-<!-- Card 2 -->
-<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-secondary-fixed/40 -z-0 pointer-events-none group-hover:scale-125 transition-transform duration-300"></div>
-<div class="flex items-center justify-between mb-space-xs relative z-10">
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Bổ nhiệm &amp; Điều chuyển</span>
-<div class="w-8 h-8 rounded-lg bg-surface-container-low text-tertiary flex items-center justify-center">
-<span class="material-symbols-outlined text-[20px]">swap_horiz</span>
-</div>
-</div>
-<div class="flex items-baseline gap-space-sm mb-1 relative z-10">
-<span class="font-display text-display text-on-surface">48</span>
-<span class="font-mono-num text-[15px] text-on-surface-variant font-medium">QĐ</span>
-</div>
-<div class="flex items-center gap-1.5 font-caption text-caption text-secondary relative z-10 truncate">
-<span class="material-symbols-outlined text-[14px] text-primary">apartment</span>
-<span class="truncate">Khối Kỹ thuật &amp; Quản lý tòa nhà</span>
-</div>
-</div>
-<!-- Card 3 -->
-<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-tertiary-fixed/30 -z-0 pointer-events-none group-hover:scale-125 transition-transform duration-300"></div>
-<div class="flex items-center justify-between mb-space-xs relative z-10">
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Tăng lương &amp; Khen thưởng</span>
-<div class="w-8 h-8 rounded-lg bg-surface-container-low text-[#16A34A] flex items-center justify-center">
-<span class="material-symbols-outlined text-[20px]">workspace_premium</span>
-</div>
-</div>
-<div class="flex items-baseline gap-space-sm mb-1 relative z-10">
-<span class="font-display text-display text-on-surface">65</span>
-<span class="font-mono-num text-[15px] text-on-surface-variant font-medium">QĐ</span>
-</div>
-<div class="flex items-center gap-1.5 font-caption text-caption text-[#16A34A] relative z-10">
-<span class="material-symbols-outlined text-[14px]">verified</span>
-<span>Chính sách phê duyệt đợt 1/2026</span>
-</div>
-</div>
-<!-- Card 4 -->
-<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-error-container/40 -z-0 pointer-events-none group-hover:scale-125 transition-transform duration-300"></div>
-<div class="flex items-center justify-between mb-space-xs relative z-10">
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Nghỉ việc &amp; Chấm dứt HĐ</span>
-<div class="w-8 h-8 rounded-lg bg-surface-container-low text-error flex items-center justify-center">
-<span class="material-symbols-outlined text-[20px]">person_remove</span>
-</div>
-</div>
-<div class="flex items-baseline gap-space-sm mb-1 relative z-10">
-<span class="font-display text-display text-on-surface">19</span>
-<span class="font-mono-num text-[15px] text-on-surface-variant font-medium">QĐ</span>
-</div>
-<div class="flex items-center gap-1.5 font-caption text-caption text-secondary relative z-10">
-<span class="material-symbols-outlined text-[14px] text-[#16A34A]">check_circle</span>
-<span>Thủ tục bàn giao hoàn tất 100%</span>
-</div>
-</div>
-</div>
-<!-- FILTER TOOLBAR & PILLS -->
-<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md mb-space-md">
-<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-md mb-space-md bg-surface-container-lowest">
-<!-- Search -->
-<div class="relative flex-1 min-w-[280px] max-w-lg">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary text-[20px] pointer-events-none">search</span>
-<input class="w-full h-[38px] pl-10 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="Tìm kiếm theo số QĐ, trích yếu, tên nhân sự, mã NV..." type="text"/>
-</div>
-<!-- Select Filters -->
+<!-- FILTER + TABLE theo view gốc DanhSachQuyetDinh -->
+<div class="grid grid-cols-1 lg:grid-cols-[250px_minmax(0,1fr)] gap-space-md mb-space-md">
+<aside class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-md self-start">
+<div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface-variant">Đơn vị</label><div class="relative"><select class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container"><option>Toàn bộ...</option><option>Chi nhánh Hà Nội</option><option>Chi nhánh Đà Nẵng</option><option>Chi nhánh TP. Hồ Chí Minh</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">expand_more</span></div></div>
+<div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface-variant">Phòng ban/Dự án</label><div class="relative"><select class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container"><option>Toàn bộ...</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">expand_more</span></div></div>
+<div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface-variant">Bộ phận</label><div class="relative"><select class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container"><option>Toàn bộ...</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">expand_more</span></div></div>
+<div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface-variant">Tình trạng</label><div class="relative"><select class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container"><option>Toàn bộ</option><option>Chưa duyệt</option><option>Đã duyệt</option><option>Không duyệt</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">expand_more</span></div></div>
+<div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface-variant">Loại QĐ</label><div class="relative"><select id="qdlLoai" onchange="qdlFilter(this.value)" class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container"><option value="all">Toàn bộ</option><option value="dd">Quyết định điều động</option><option value="nv">Quyết định nghỉ việc, nghỉ hưu</option><option value="bn">Quyết định bổ nhiệm, miễn nhiệm</option><option value="dcl">Quyết định điều chỉnh lương</option><option value="kt">Quyết định khen thưởng</option><option value="kl">Quyết định kỷ luật</option><option value="nsld">Quyết định thưởng NSLD</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[18px] text-outline pointer-events-none">expand_more</span></div></div>
+</aside>
+<section class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden min-w-0">
+<div class="p-space-md flex flex-wrap items-center justify-between gap-space-sm">
 <div class="flex flex-wrap items-center gap-space-sm">
-<div class="relative min-w-[190px]">
-<select class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none focus:outline-none focus:ring-2 focus:ring-primary-container transition-all">
-<option value="">Loại quyết định (Tất cả)</option>
-<option value="tiep-nhan">Tiếp nhận chính thức</option>
-<option value="bo-nhiem">Bổ nhiệm</option>
-<option value="bai-nhiem">Bãi nhiệm</option>
-<option value="dieu-chuyen">Điều chuyển vị trí</option>
-<option value="tang-luong">Tăng lương</option>
-<option value="khen-thuong">Khen thưởng</option>
-<option value="ky-luat">Kỷ luật</option>
-<option value="cham-dut">Chấm dứt HĐLĐ</option>
-</select>
-<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span>
+<div class="flex items-center gap-2"><label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Từ ngày</label><input type="text" placeholder="dd/mm/yyyy" class="h-[38px] w-36 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"/></div><div class="flex items-center gap-2"><label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Đến ngày</label><input type="text" placeholder="dd/mm/yyyy" class="h-[38px] w-36 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"/></div>
+<div class="relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-outline">search</span><input type="text" placeholder="Tìm kiếm" class="h-[38px] w-56 pl-9 pr-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"/></div>
+<button type="button" class="h-[38px] px-4 rounded-lg font-label-md text-label-md shadow-sm flex items-center gap-2 transition-colors bg-surface-container-low hover:bg-surface-container text-on-surface"><span class="material-symbols-outlined text-[18px]">filter_alt</span>Lọc</button>
+<button type="button" class="h-[38px] px-4 rounded-lg font-label-md text-label-md shadow-sm flex items-center gap-2 transition-colors bg-surface-container-low hover:bg-surface-container text-on-surface"><span class="material-symbols-outlined text-[18px]">print</span>In</button>
 </div>
-<div class="relative min-w-[160px]">
-<select class="w-full h-[38px] px-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface appearance-none focus:outline-none focus:ring-2 focus:ring-primary-container transition-all">
-<option value="">Cơ quan ký</option>
-<option value="hdqt">Hội đồng Quản trị</option>
-<option value="tgd">Tổng Giám đốc</option>
-<option value="ptgd">Phó Tổng Giám đốc</option>
-</select>
-<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span>
-</div>
-<div class="relative min-w-[170px]">
-<input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date"/>
-</div>
-<button class="h-[38px] px-3 bg-surface-container-low hover:bg-surface-container text-secondary hover:text-on-surface rounded-lg transition-colors flex items-center justify-center gap-1 font-label-md text-label-md" title="Đặt lại bộ lọc" type="button">
-<span class="material-symbols-outlined text-[18px]">restart_alt</span>
-<span class="hidden xl:inline">Làm mới</span>
-</button>
-</div>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pb-space-md"><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Đơn vị</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Tất cả đơn vị">Tất cả đơn vị</option><option value="Khối Vận hành &amp; Quản lý Tòa nhà">Khối Vận hành &amp; Quản lý Tòa nhà</option><option value="Khối Kỹ thuật &amp; Bảo trì Cơ điện">Khối Kỹ thuật &amp; Bảo trì Cơ điện</option><option value="Khối Quản trị &amp; Hỗ trợ Hội sở">Khối Quản trị &amp; Hỗ trợ Hội sở</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Phòng ban/Dự án</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Tất cả phòng ban/dự án">Tất cả phòng ban/dự án</option><option value="Ban QL Tòa nhà Keangnam">Ban QL Tòa nhà Keangnam</option><option value="Ban QLDA PMC Tower">Ban QLDA PMC Tower</option><option value="Phòng Kỹ thuật Điện lạnh">Phòng Kỹ thuật Điện lạnh</option><option value="Ban An ninh &amp; Khách hàng">Ban An ninh &amp; Khách hàng</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Bộ phận</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Tất cả bộ phận">Tất cả bộ phận</option><option value="Tổ Cơ điện BMS">Tổ Cơ điện BMS</option><option value="Tổ Kỹ thuật">Tổ Kỹ thuật</option><option value="Tổ An ninh">Tổ An ninh</option><option value="Tổ Lễ tân">Tổ Lễ tân</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Thời hạn hợp đồng</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Tất cả">Tất cả</option><option value="Hợp đồng 12 tháng">Hợp đồng 12 tháng</option><option value="Hợp đồng 36 tháng">Hợp đồng 36 tháng</option><option value="Không xác định thời hạn">Không xác định thời hạn</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Tình trạng</label><div class="relative"><select class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all pr-8 appearance-none cursor-pointer"><option value="Toàn bộ">Toàn bộ</option><option value="Chưa duyệt">Chưa duyệt</option><option value="Đã duyệt">Đã duyệt</option><option value="Không duyệt">Không duyệt</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary pointer-events-none text-[18px]">expand_more</span></div></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Từ ngày</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date"/></div><div class="flex flex-col gap-1.5"><label class="font-label-md text-label-md text-on-surface font-medium">Đến ngày</label><input class="w-full h-[38px] px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" type="date"/></div><div class="flex items-end"><label class="flex items-center gap-2 cursor-pointer font-body-md text-body-md text-on-surface"><input class="w-4 h-4 rounded accent-primary-container cursor-pointer" type="checkbox"/><span>Cảnh báo hết hạn</span></label></div></div>
-<!-- Quick Filter Pills -->
-<div class="flex items-center gap-space-xs overflow-x-auto pb-1 text-label-sm font-label-sm">
-<button class="px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-semibold flex items-center gap-1.5 shadow-sm shrink-0" type="button">
-<span>Tất cả</span>
-<span class="px-1.5 py-0.2 rounded-full bg-white/20 font-mono-num text-[11px]">142</span>
-</button>
-<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors flex items-center gap-1.5 shrink-0" type="button">
-<span>Bổ nhiệm</span>
-<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high font-mono-num text-[11px]">36</span>
-</button>
-<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors flex items-center gap-1.5 shrink-0" type="button">
-<span>Điều chuyển</span>
-<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high font-mono-num text-[11px]">12</span>
-</button>
-<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors flex items-center gap-1.5 shrink-0" type="button">
-<span>Lương &amp; Phúc lợi</span>
-<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high font-mono-num text-[11px]">65</span>
-</button>
-<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors flex items-center gap-1.5 shrink-0" type="button">
-<span>Khen thưởng</span>
-<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high font-mono-num text-[11px]">10</span>
-</button>
-<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors flex items-center gap-1.5 shrink-0" type="button">
-<span>Chấm dứt HĐ</span>
-<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high font-mono-num text-[11px]">19</span>
-</button>
-</div>
-</div>
-<!-- DATA TABLE -->
-<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden mb-space-md">
-<div class="overflow-x-auto">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider select-none h-10">
-<th class="py-2.5 px-space-md w-12 text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</th>
-<th class="py-2.5 px-space-sm w-12 text-center">STT</th>
-<th class="py-2.5 px-space-md whitespace-nowrap">Số Quyết định</th>
-<th class="py-2.5 px-space-md whitespace-nowrap">Phân loại</th>
-<th class="py-2.5 px-space-md whitespace-nowrap">Nhân sự thụ hưởng</th>
-<th class="py-2.5 px-space-md min-w-[240px]">Trích yếu nội dung</th>
-<th class="py-2.5 px-space-md whitespace-nowrap">Ngày ký &amp; Hiệu lực</th>
-<th class="py-2.5 px-space-md whitespace-nowrap">Người ký</th>
-<th class="py-2.5 px-space-md whitespace-nowrap">Trạng thái</th>
-<th class="py-2.5 px-space-md text-center whitespace-nowrap">Văn bản</th>
-<th class="py-2.5 px-space-md text-right whitespace-nowrap">Thao tác</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-surface-container-low text-body-md font-body-md text-on-surface">
-<!-- Row 1: Bo nhiem -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">01</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-primary hover:underline flex items-center gap-1.5" href="#">
-<span>184/QĐ-PMC-HĐQT</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#E0F2FE] text-[#0284C7]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#0284C7]"></span>
-                Bổ nhiệm
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
 <div class="flex items-center gap-space-sm">
-<img class="w-8 h-8 rounded-full object-cover shrink-0 shadow-sm" data-alt="Corporate headshot of Vietnamese male manager in executive attire, light neutral office background, highly professional studio lighting" src="../shared/img/img-24.jpg"/>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Trần Anh Dũng</span>
-<span class="font-mono-num text-caption text-secondary">PMC-0842</span>
+<button type="button" class="h-[38px] px-4 rounded-lg font-label-md text-label-md shadow-sm flex items-center gap-2 transition-colors bg-surface-container-low hover:bg-surface-container text-on-surface"><span class="material-symbols-outlined text-[18px]">description</span>Xuất Excel</button>
+<button type="button" class="h-[38px] px-4 rounded-lg font-label-md text-label-md shadow-sm flex items-center gap-2 transition-colors bg-primary hover:bg-[#124E88] text-on-primary" onclick="qdOpen(window.qdlCur&&window.qdlCur!=='all'?window.qdlCur:'dd')"><span class="material-symbols-outlined text-[18px]">add</span>Thêm</button>
 </div>
 </div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-on-surface line-clamp-2 max-w-sm">
-                V/v Bổ nhiệm chức vụ Trưởng Ban Quản lý Tòa nhà Keangnam Landmark Tower
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 15/02/2026</span>
-<span class="text-secondary">HL: 01/03/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Nguyễn Hồng Minh</span>
-<span class="font-caption text-[11px] text-secondary">Chủ tịch HĐQT</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#FEF3C7] text-[#D97706]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#D97706]"></span>
-                Chờ hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="#" title="QD-184-PMC-HDQT.pdf (Đã ký số CA)">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" title="Xem chi tiết" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" title="Tải xuống" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" title="In quyết định" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-<!-- Row 2: Dieu chuyen -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">02</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-primary hover:underline flex items-center gap-1.5" href="#">
-<span>92/QĐ-PMC-TGĐ</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F3E8FF] text-[#7E22CE]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#7E22CE]"></span>
-                Điều chuyển
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex items-center gap-space-sm">
-<img class="w-8 h-8 rounded-full object-cover shrink-0 shadow-sm" data-alt="Portrait of young Vietnamese female engineer in smart casual attire, clean corporate office setting, bright natural daylight" src="../shared/img/img-42.jpg"/>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Lê Hoàng Yến</span>
-<span class="font-mono-num text-caption text-secondary">PMC-1109</span>
-</div>
-</div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-on-surface line-clamp-2 max-w-sm">
-                V/v Điều chuyển công tác sang Khối Kỹ thuật &amp; Vận hành Dự án Lotte Mall
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 08/02/2026</span>
-<span class="text-secondary">HL: 10/02/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Vũ Đức Thắng</span>
-<span class="font-caption text-[11px] text-secondary">Tổng Giám đốc</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
-                Đã có hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="#" title="QD-92-PMC-TGD.pdf (Đã ký số CA)">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-<!-- Row 3: Tang luong -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">03</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-primary hover:underline flex items-center gap-1.5" href="#">
-<span>88/QĐ-PMC-TGĐ</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
-                Tăng lương
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex items-center gap-space-sm">
-<img class="w-8 h-8 rounded-full object-cover shrink-0 shadow-sm" data-alt="Portrait of senior Vietnamese male finance specialist with eyeglasses and tailored blue shirt in a modern high-rise office" src="../shared/img/img-70.jpg"/>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Phạm Quốc Cường</span>
-<span class="font-mono-num text-caption text-secondary">PMC-0317</span>
-</div>
-</div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-on-surface line-clamp-2 max-w-sm">
-                V/v Điều chỉnh ngạch lương Cấp bậc Chuyên gia Cao cấp đợt 1/2026
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 01/02/2026</span>
-<span class="text-secondary">HL: 01/02/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Vũ Đức Thắng</span>
-<span class="font-caption text-[11px] text-secondary">Tổng Giám đốc</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
-                Đã có hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="#" title="QD-88-PMC-TGD.pdf (Đã ký số CA)">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-<!-- Row 4: Thoi viec -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">04</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-primary hover:underline flex items-center gap-1.5" href="#">
-<span>75/QĐ-PMC-TGĐ</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#FEE2E2] text-[#B91C1C]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#B91C1C]"></span>
-                Thôi việc
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex items-center gap-space-sm">
-<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center justify-center font-semibold text-caption shrink-0">
-                  ĐT
-                </div>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Đinh Tuấn Tú</span>
-<span class="font-mono-num text-caption text-secondary">PMC-2051</span>
-</div>
-</div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-on-surface line-clamp-2 max-w-sm">
-                V/v Chấm dứt hợp đồng lao động theo nguyện vọng cá nhân
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 20/01/2026</span>
-<span class="text-secondary">HL: 31/01/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Vũ Đức Thắng</span>
-<span class="font-caption text-[11px] text-secondary">Tổng Giám đốc</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
-                Đã có hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="#" title="QD-75-PMC-TGD.pdf (Đã ký số CA)">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-<!-- Row 5: Khen thuong -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">05</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-primary hover:underline flex items-center gap-1.5" href="#">
-<span>63/QĐ-PMC-HĐQT</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#FEF9C3] text-[#A16207]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#A16207]"></span>
-                Khen thưởng
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex items-center gap-space-sm">
-<div class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-semibold text-caption shrink-0">
-                  NH
-                </div>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Nguyễn Hoàng Long</span>
-<span class="font-mono-num text-caption text-secondary">PMC-0520</span>
-</div>
-</div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-on-surface line-clamp-2 max-w-sm">
-                V/v Khen thưởng thành tích xuất sắc trong công tác Quản lý Vận hành An toàn Tòa nhà năm 2025
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 15/01/2026</span>
-<span class="text-secondary">HL: 15/01/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Nguyễn Hồng Minh</span>
-<span class="font-caption text-[11px] text-secondary">Chủ tịch HĐQT</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
-                Đã có hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="#" title="QD-63-PMC-HDQT.pdf (Đã ký số CA)">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-<!-- Row 6: Tiep nhan chinh thuc -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">06</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-primary hover:underline flex items-center gap-1.5" href="#">
-<span>51/QĐ-PMC-TGĐ</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#E0F2FE] text-[#0284C7]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#0284C7]"></span>
-                Tiếp nhận
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex items-center gap-space-sm">
-<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-semibold text-caption shrink-0">
-                  NM
-                </div>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Ngô Minh Tâm</span>
-<span class="font-mono-num text-caption text-secondary">PMC-2289</span>
-</div>
-</div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-on-surface line-clamp-2 max-w-sm">
-                V/v Tiếp nhận nhân sự chính thức sau thời gian thử thách kỹ thuật tòa nhà
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 10/01/2026</span>
-<span class="text-secondary">HL: 12/01/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Vũ Đức Thắng</span>
-<span class="font-caption text-[11px] text-secondary">Tổng Giám đốc</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span>
-                Đã có hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary transition-colors" href="#" title="QD-51-PMC-TGD.pdf (Đã ký số CA)">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-<!-- Row 7: Het hieu luc -->
-<tr class="hover:bg-surface-container-low/60 transition-colors group">
-<td class="py-3 px-space-md text-center">
-<input class="w-4 h-4 rounded text-primary focus:ring-primary-container border-outline-variant cursor-pointer" type="checkbox"/>
-</td>
-<td class="py-3 px-space-sm text-center font-mono-num text-caption text-secondary">07</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<a class="font-mono-num font-semibold text-secondary hover:underline flex items-center gap-1.5" href="#">
-<span>02/QĐ-PMC-HĐQT</span>
-</a>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F1F5F9] text-[#64748B]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#64748B]"></span>
-                Biệt phái
-              </span>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex items-center gap-space-sm">
-<div class="w-8 h-8 rounded-full bg-surface-container-highest text-secondary flex items-center justify-center font-semibold text-caption shrink-0">
-                  TH
-                </div>
-<div class="flex flex-col">
-<span class="font-body-md-medium text-body-md-medium font-semibold text-on-surface">Trần Hải Nam</span>
-<span class="font-mono-num text-caption text-secondary">PMC-0118</span>
-</div>
-</div>
-</td>
-<td class="py-3 px-space-md">
-<p class="font-body-md text-body-md text-secondary line-clamp-2 max-w-sm">
-                V/v Biệt phái Chuyên gia Vận hành hệ thống PCCC sang Chi nhánh Miền Trung (Hết thời hạn)
-              </p>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col font-mono-num text-caption">
-<span class="text-on-surface">Ký: 02/01/2025</span>
-<span class="text-secondary">HL: 01/01/2026</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<div class="flex flex-col">
-<span class="font-body-md-medium text-[13px] font-medium text-on-surface">Nguyễn Hồng Minh</span>
-<span class="font-caption text-[11px] text-secondary">Chủ tịch HĐQT</span>
-</div>
-</td>
-<td class="py-3 px-space-md whitespace-nowrap">
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F1F5F9] text-[#64748B]">
-<span class="w-1.5 h-1.5 rounded-full bg-[#64748B]"></span>
-                Hết hiệu lực
-              </span>
-</td>
-<td class="py-3 px-space-md text-center whitespace-nowrap">
-<a class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-secondary transition-colors" href="#" title="QD-02-PMC-HDQT.pdf">
-<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
-</a>
-</td>
-<td class="py-3 px-space-md text-right whitespace-nowrap">
-<div class="flex items-center justify-end gap-1 opacity-90 group-hover:opacity-100">
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">visibility</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-primary transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">download</span>
-</button>
-<button class="w-8 h-8 rounded-lg hover:bg-surface-container-low text-secondary hover:text-on-surface transition-colors flex items-center justify-center" type="button">
-<span class="material-symbols-outlined text-[18px]">print</span>
-</button>
-</div>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<!-- TABLE FOOTER / PAGINATION -->
-<div class="p-space-md bg-surface-container-lowest flex flex-col sm:flex-row items-center justify-between gap-space-md">
-<div class="flex items-center gap-space-sm text-secondary font-body-sm text-body-sm">
-<span>Hiển thị</span>
-<select class="h-8 px-2 bg-surface-container-low rounded-lg text-on-surface font-mono-num text-[13px] focus:outline-none focus:ring-1 focus:ring-primary-container">
-<option>10</option>
-<option>25</option>
-<option>50</option>
-</select>
-<span>trong <strong class="text-on-surface font-mono-num">142</strong> bản ghi</span>
-</div>
-<div class="flex items-center gap-1 font-mono-num text-caption">
-<button class="w-8 h-8 rounded-lg flex items-center justify-center text-secondary hover:bg-surface-container-low transition-colors disabled:opacity-40" disabled="" type="button">
-<span class="material-symbols-outlined text-[18px]">chevron_left</span>
-</button>
-<button class="w-8 h-8 rounded-lg bg-primary text-on-primary font-semibold flex items-center justify-center shadow-sm" type="button">1</button>
-<button class="w-8 h-8 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-center" type="button">2</button>
-<button class="w-8 h-8 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-center" type="button">3</button>
-<span class="px-1 text-secondary">…</span>
-<button class="w-8 h-8 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-center" type="button">15</button>
-<button class="w-8 h-8 rounded-lg flex items-center justify-center text-secondary hover:bg-surface-container-low transition-colors" type="button">
-<span class="material-symbols-outlined text-[18px]">chevron_right</span>
-</button>
-</div>
-</div>
+<div class="overflow-x-auto"><table class="w-full text-left border-collapse">
+<thead><tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider select-none h-10">
+<th class="py-2.5 px-space-md w-[60px] text-center">STT</th><th class="py-2.5 px-space-md w-[210px]">Số QĐ</th><th class="py-2.5 px-space-md w-[100px]">Mã NS</th><th class="py-2.5 px-space-md w-[200px]">Nhân sự</th><th class="py-2.5 px-space-md w-[120px]">Ngày ký</th><th class="py-2.5 px-space-md w-[120px] col-hh">Ngày hết hạn</th><th class="py-2.5 px-space-md">Loại</th><th class="py-2.5 px-space-md w-[110px]">Tình trạng</th><th class="py-2.5 px-space-md w-[130px] text-center">Chỉnh sửa</th>
+</tr></thead>
+<tbody class="divide-y divide-surface-container-low text-body-md font-body-md text-on-surface" id="qdlBody">
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="dd">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">1</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261101.01/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC1737</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Đỗ Văn Đạo</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">01/11/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh">01/05/2027</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Điều động</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">Chưa duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-[#16A34A]" title="Duyệt quyết định"><span class="material-symbols-outlined text-[18px]">check</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="dd"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="dd">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">2</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261008.04/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC8649</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Trần Văn Hùng Em</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">08/10/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh"></td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Điều động</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-primary-fixed/50 text-primary">Đã duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="dd"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="nv">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">3</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261115.02/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC8533</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Võ Kim Ngân</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">15/11/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh"></td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Nghỉ việc</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-primary-fixed/50 text-primary">Đã duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="nv"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="bn">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">4</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261020.03/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC8618</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Nguyễn Hoàng Mạnh</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">20/10/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh">20/10/2027</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Bổ nhiệm</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-primary-fixed/50 text-primary">Đã duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="bn"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="bn">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">5</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261125.05/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC8802</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Nguyễn Đặng Trúc</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">25/11/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh"></td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Miễn nhiệm</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">Chưa duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-[#16A34A]" title="Duyệt quyết định"><span class="material-symbols-outlined text-[18px]">check</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="bn"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="dcl">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">6</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261201.06/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC8105</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Trần Thị Thùy Như</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">01/12/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh"></td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Điều chỉnh lương</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-[#F0FDF4] text-[#16A34A]">Chưa duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-[#16A34A]" title="Duyệt quyết định"><span class="material-symbols-outlined text-[18px]">check</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="dcl"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="kt">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">7</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261030.07/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC7386</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Thiều Đức Trung</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">30/10/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh"></td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Khen thưởng</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-primary-fixed/50 text-primary">Đã duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="kt"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="kl">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">8</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">261112.08/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC3061</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Nguyễn Văn Hoàng</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">12/11/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh">12/02/2027</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Kỷ luật</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-error-container text-error">Không duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="kl"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-qdt="nsld">
+<td class="py-3 px-space-md text-center font-mono-num text-secondary">9</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num font-semibold text-primary">260901.09/2026/QĐHR-PMC</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">PMC8774</td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold text-on-surface">Nguyễn Thúy Trang</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num">01/09/2026</td>
+<td class="py-3 px-space-md whitespace-nowrap font-mono-num col-hh"></td>
+<td class="py-3 px-space-md whitespace-nowrap font-semibold">Thưởng năng suất lao động</td>
+<td class="py-3 px-space-md whitespace-nowrap"><span class="inline-flex px-2.5 py-0.5 rounded-full text-[12px] font-medium bg-primary-fixed/50 text-primary">Đã duyệt</span></td>
+<td class="py-3 px-space-md"><div class="flex items-center justify-center gap-1"><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-secondary" title="Dừng thưởng quyết định" onclick="pmcOpen('dungThuongModal')"><span class="material-symbols-outlined text-[18px]">stop_circle</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-amber-600" title="Sửa" data-qdtype="nsld"><span class="material-symbols-outlined text-[18px]">edit</span></button><button type="button" class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors hover:bg-surface-container-low  text-error" title="Xóa"><span class="material-symbols-outlined text-[18px]">delete</span></button></div></td></tr>
+</tbody></table></div>
+</section>
 </div>
 <style id="qdf-css">
 #qdForm .qdf-pill{display:inline-block;background:#1967B2;color:#fff;font-size:11px;font-weight:600;border-radius:999px;padding:1px 9px;margin-bottom:3px}
@@ -832,4 +270,16 @@ document.addEventListener('click',function(ev){
  if(!tr&&(b.textContent||'').indexOf('Tạo quyết định mới')>-1){ev.preventDefault();ev.stopPropagation();window.qdOpen('dd');}
 },true);
 })();
-</script><!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>
+</script><script>/*QDL*/(function(){
+window.qdlCur='all';
+window.qdlFilter=function(k){window.qdlCur=k;
+ document.querySelectorAll('#qdlBody tr').forEach(function(r){r.style.display=(k==='all'||r.getAttribute('data-qdt')===k)?'':'none'});
+ var s=document.getElementById('qdlLoai');if(s&&s.value!==k)s.value=k;
+ var t={"dd":"Quyết định điều động","nv":"Quyết định nghỉ việc, nghỉ hưu","bn":"Quyết định bổ nhiệm, miễn nhiệm","dcl":"Quyết định điều chỉnh lương","kt":"Quyết định khen thưởng","kl":"Quyết định kỷ luật","nsld":"Quyết định thưởng NSLD"};
+ var el=document.querySelector('h1');if(el)el.textContent=(k==='all')?'Danh sách quyết định':t[k];
+ var hide=(k==='nv'||k==='kt'||k==='nsld')?false:false;
+};
+function fromHash(){var k=(location.hash||'').slice(1);if(!/^(dd|nv|bn|dcl|kt|kl|nsld)$/.test(k))k='all';window.qdlFilter(k);}
+window.addEventListener('hashchange',fromHash);fromHash();
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('button[data-qdtype]');if(b){ev.preventDefault();ev.stopPropagation();window.qdOpen(b.getAttribute('data-qdtype'));}},true);
+})();</script><!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>

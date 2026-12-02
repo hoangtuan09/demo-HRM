@@ -134,5 +134,5 @@ function qdG(k){
   document.querySelectorAll('[data-tab]').forEach(function(b){var on=b.getAttribute('data-tab')===k;b.className='px-3.5 py-1.5 rounded-lg font-label-md text-label-md shrink-0 transition-colors '+(on?'bg-primary-container text-on-primary':'text-on-surface-variant hover:bg-surface-container-low');if(on){var t=document.getElementById('qdTitle');if(t)t.textContent=b.getAttribute('data-title');var bc=document.getElementById('qdCrumb');if(bc)bc.textContent=b.getAttribute('data-title');}});
   document.querySelectorAll('.col-hh').forEach(function(e){e.style.display=(k==='hdkth')?'none':''});
 }
-qdG('dd');</script>
+(function(){var k=(location.hash||'').slice(1);if(!/^(dd|nv|bn|kt|kl|dcl|nsld)$/.test(k))k='dd';qdG(k);window.addEventListener('hashchange',function(){location.reload();});})();</script>
 <!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script><script>/*QD-TITLE*/(function(){var o=window.pmcOpen;window.pmcOpen=function(id){if(id==='qdModal'){var on=document.querySelector('[data-tab].bg-primary-container');var t=on?on.getAttribute('data-title'):'Quyết định';var m=document.getElementById('qdModal');var hh=m&&m.querySelector('h3');if(hh)hh.textContent=t;}return o.apply(this,arguments);};})();</script></body></html>
