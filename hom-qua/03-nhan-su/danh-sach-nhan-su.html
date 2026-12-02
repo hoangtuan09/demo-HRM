@@ -578,4 +578,8 @@ function pmcClose(id){var m=document.getElementById(id);if(m){m.classList.add('h
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){document.querySelectorAll('[data-pmc-modal]').forEach(function(m){pmcClose(m.id)})}});
 function pmcBind(sel,id){document.querySelectorAll(sel).forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();pmcOpen(id)})})}
 pmcBind('button[title="Bộ lọc nâng cao"]','nsAdvFilterModal');</script>
-<!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script></body></html>
+<!--PMC-ADD-END--></main></div><script src="../shared/nav.js"></script><script>/*HOSO-LINK*/(function(){var U='ho-so-nhan-su-B-tab-doc-tuong-tac.html';
+document.addEventListener('click',function(e){var t=e.target;
+ var b=t.closest&&t.closest('button[title="Thêm mới"]'); if(b){location.href=U;return;}
+ var a=t.closest&&t.closest('a[title="Sửa"]'); if(a){location.href=U;}
+});})();</script></body></html>

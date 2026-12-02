@@ -75,4 +75,8 @@ function pmcOpen(id){var m=document.getElementById(id);if(m){m.classList.remove(
 function pmcClose(id){var m=document.getElementById(id);if(m){m.classList.add('hidden');m.classList.remove('flex');}}
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){document.querySelectorAll('[data-pmc-modal]').forEach(function(m){pmcClose(m.id)})}});
 </script>
-</main></div><script src="../shared/nav.js"></script></body></html>
+</main></div><script src="../shared/nav.js"></script><script>/*HOSO-LINK*/(function(){var U='ho-so-nhan-su-B-tab-doc-tuong-tac.html';
+document.addEventListener('click',function(e){var t=e.target;
+ var b=t.closest&&t.closest('button[title="Thêm mới"]'); if(b){location.href=U;return;}
+ var a=t.closest&&t.closest('a[title="Sửa"]'); if(a){location.href=U;}
+});})();</script></body></html>
