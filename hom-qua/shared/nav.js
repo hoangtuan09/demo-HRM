@@ -56,9 +56,9 @@
         ])
       ], 'menu'),
       P('Sơ đồ tổ chức', [
-        L('Công ty', null),
-        L('Chi nhánh', null),
-        L('Phòng ban/Dự án', null),
+        L('Công ty', '08-danh-muc/cong-ty.html'),
+        L('Chi nhánh', '08-danh-muc/chi-nhanh.html'),
+        L('Phòng ban/Dự án', '08-danh-muc/phong-ban-du-an.html'),
         L('Bộ phận', '03-nhan-su/co-cau-to-chuc.html'),
         L('Định biên', '03-nhan-su/dinh-bien-nhan-su.html')
       ], 'account_tree'),
