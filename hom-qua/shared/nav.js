@@ -1,133 +1,190 @@
-/* Menu điều hướng dùng chung cho toàn bộ màn hình HRM. Mỗi trang chỉ cần <aside id="app-sidebar" data-mode="fixed|flow" data-old-w="..."> */
+/* Menu điều hướng dùng chung — cấu trúc theo menu thật của app (HRM-PMC/Views/Shared/_Menu.cshtml).
+   Mỗi trang chỉ cần <aside id="app-sidebar" data-mode="fixed|flow" data-old-w="..."> */
 (function () {
   'use strict';
   var NEW_W = 256;
   var cs = document.currentScript;
-  var ROOT = new URL('../', cs ? cs.src : location.href).href; // thư mục screens/
+  var ROOT = new URL('../', cs ? cs.src : location.href).href; // thư mục screens/ (hoặc hom-qua/)
 
-  // [nhãn, đường dẫn tương đối từ screens/, icon Material Symbols, (tuỳ chọn) các trang biến thể cũng tô sáng mục này]
+  // L(nhãn, trang|null, [trang liên quan]) = mục lá;  P(nhãn, [con...], icon) = mục cha có menu con.
+  // trang = null  → mục có ở app thật nhưng chưa có mockup (hiện mờ, không bấm được).
+  function L(t, p, alt, ic) { return { t: t, p: p, alt: alt || [], ic: ic || '' }; }
+  function P(t, ch, ic) { return { t: t, ch: ch, ic: ic || '' }; }
+
   var MENU = [
-    ['TỔNG QUAN', 'grid_view', [
-      ['Tổng quan', '02-dashboard/tong-quan-A.html', 'grid_view', ['02-dashboard/trang-chu-dashboard-B.html']]
-    ]],
-    ['NHÂN SỰ', 'groups', [
-      ['Danh sách nhân sự', '03-nhan-su/danh-sach-nhan-su.html', 'badge', ['03-nhan-su/ho-so-nhan-su-A-ly-lich.html', '03-nhan-su/ho-so-nhan-su-B-tab-doc-tuong-tac.html', '03-nhan-su/ho-so-nhan-su-C-all-in-one.html']],
-      ['Cơ cấu tổ chức', '03-nhan-su/co-cau-to-chuc.html', 'corporate_fare'],
-      ['Sơ đồ tổ chức', '03-nhan-su/so-do-to-chuc.html', 'account_tree'],
-      ['Định biên nhân sự', '03-nhan-su/dinh-bien-nhan-su.html', 'pie_chart'],
-      ['Thông tin đơn vị', '03-nhan-su/thong-tin-don-vi.html', 'apartment'],
-      ['Hợp đồng lao động', '03-nhan-su/hop-dong-lao-dong.html', 'description'],
-      ['Quyết định nhân sự', '03-nhan-su/danh-sach-quyet-dinh.html', 'gavel'],
-      ['Thử thách – Thử việc', '03-nhan-su/thu-thach-thu-viec.html', 'hourglass_empty'],
-      ['Nghỉ việc & bàn giao', '03-nhan-su/nghi-viec-ban-giao.html', 'person_remove'],
-      ['Nghỉ sinh – Thai sản', '03-nhan-su/nghi-sinh-thai-san.html', 'pregnant_woman']
-    ]],
-    ['XÉT DUYỆT', 'fact_check', [
-      ['Tra cứu đề nghị', '03-nhan-su/tra-cuu-de-nghi.html', 'find_in_page'],
-      ['Xét duyệt thông tin nhân sự', '03-nhan-su/xet-duyet-thong-tin-nhan-su.html', 'manage_accounts'],
-      ['Xét duyệt quan hệ nhân sự', '03-nhan-su/xet-duyet-quan-he-nhan-su.html', 'diversity_3'],
-      ['Xét duyệt đổi ca', '03-nhan-su/xet-duyet-doi-ca.html', 'published_with_changes']
-    ]],
-    ['CHẤM CÔNG', 'event_available', [
-      ['Phân ca', '04-cham-cong/phan-ca.html', 'calendar_view_month'],
-      ['Gán ca làm việc', '04-cham-cong/gan-ca-lam-viec.html', 'schedule'],
-      ['Gán địa điểm làm việc', '04-cham-cong/gan-dia-diem-lam-viec.html', 'location_on'],
-      ['Chấm công thủ công', '04-cham-cong/cham-cong-thu-cong.html', 'edit_calendar'],
-      ['Đăng ký nghỉ phép', '04-cham-cong/dang-ky-nghi-phep.html', 'beach_access'],
-      ['Làm thêm giờ (OT)', '04-cham-cong/lam-them-gio-ot.html', 'more_time']
-    ]],
-    ['TIỀN LƯƠNG', 'payments', [
-      ['Thông tin lương', '05-luong/thong-tin-luong-ngach-bac.html', 'account_balance_wallet'],
-      ['Tham số lương', '05-luong/tham-so-luong.html', 'tune'],
-      ['Giảm trừ gia cảnh', '05-luong/giam-tru-gia-canh.html', 'family_restroom'],
-      ['Bảng tính lương tháng', '05-luong/bang-tinh-luong-thang.html', 'calculate'],
-      ['In phiếu lương', '05-luong/in-phieu-luong.html', 'receipt_long'],
-      ['Tổng hợp chi phí', '05-luong/tong-hop-chi-phi.html', 'savings']
-    ]],
-    ['TUYỂN DỤNG & ĐÀO TẠO', 'school', [
-      ['Kế hoạch tuyển dụng', '06-tuyen-dung-dao-tao/ke-hoach-tuyen-dung.html', 'event_note'],
-      ['Hồ sơ ứng viên', '06-tuyen-dung-dao-tao/ho-so-ung-vien-pipeline.html', 'person_search'],
-      ['Lớp đào tạo', '06-tuyen-dung-dao-tao/lop-dao-tao.html', 'cast_for_education'],
-      ['Lịch đào tạo', '06-tuyen-dung-dao-tao/lich-dao-tao.html', 'event'],
-      ['Thông báo chiêu sinh', '06-tuyen-dung-dao-tao/thong-bao-chieu-sinh.html', 'campaign'],
-      ['Đăng ký đào tạo', '06-tuyen-dung-dao-tao/dang-ky-xet-duyet-dao-tao.html', 'how_to_reg'],
-      ['Khung đào tạo theo chức danh', '06-tuyen-dung-dao-tao/khung-dao-tao-theo-chuc-danh.html', 'account_tree'],
-      ['DM Giảng viên', '06-tuyen-dung-dao-tao/danh-muc-giang-vien.html', 'record_voice_over'],
-      ['DM Khóa đào tạo', '06-tuyen-dung-dao-tao/danh-muc-khoa-dao-tao.html', 'menu_book'],
-      ['DM Chứng chỉ đào tạo', '06-tuyen-dung-dao-tao/danh-muc-chung-chi-dao-tao.html', 'workspace_premium'],
-      ['DM Tài liệu đào tạo', '06-tuyen-dung-dao-tao/danh-muc-tai-lieu-dao-tao.html', 'description'],
-      ['DM Video đào tạo', '06-tuyen-dung-dao-tao/danh-muc-video-dao-tao.html', 'smart_display']
-    ]],
-    ['BÁO CÁO', 'insert_chart', [
-      ['Diễn biến nhân sự', '07-bao-cao/dien-bien-nhan-su.html', 'timeline'],
-      ['Thống kê tỷ lệ nhân sự', '07-bao-cao/thong-ke-ty-le-nhan-su.html', 'donut_small'],
-      ['Nhân sự mới', '07-bao-cao/nhan-su-moi.html', 'person_add'],
-      ['Hết hạn hợp đồng', '07-bao-cao/het-han-hop-dong.html', 'event_busy'],
-      ['Nhân sự nghỉ việc', '07-bao-cao/nhan-su-nghi-viec.html', 'person_off'],
-      ['Sinh nhật', '07-bao-cao/sinh-nhat.html', 'cake'],
-      ['Bảo hiểm xã hội', '07-bao-cao/bao-hiem-xa-hoi.html', 'health_and_safety'],
-      ['Tổng hợp lương tháng', '07-bao-cao/tong-hop-luong-thang.html', 'request_quote'],
-      ['Biểu thuế TNCN (Mẫu 1)', '07-bao-cao/thue-tncn-mau-1.html', 'receipt'],
-      ['Chuyển khoản / Tiền mặt', '07-bao-cao/chuyen-khoan-tien-mat.html', 'account_balance'],
-      ['Quan hệ vợ chồng', '07-bao-cao/quan-he-vo-chong.html', 'favorite'],
-      ['Tình trạng hôn nhân', '07-bao-cao/tinh-trang-hon-nhan.html', 'diversity_1'],
-      ['Con nhân sự', '07-bao-cao/con-nhan-vien.html', 'child_care'],
-      ['Hết hạn BHYT', '07-bao-cao/het-han-bhyt.html', 'medical_services'],
-      ['Hết thử việc chưa ký HĐ', '07-bao-cao/het-thu-viec-chua-ky-hd.html', 'assignment_late'],
-      ['Báo tăng BHXH', '07-bao-cao/bao-tang-bhxh.html', 'trending_up'],
-      ['Báo giảm BHXH', '07-bao-cao/bao-giam-bhxh.html', 'trending_down'],
-      ['Nhật ký tăng/giảm BHXH', '07-bao-cao/nhat-ky-tang-giam-bhxh.html', 'swap_vert'],
-      ['Biểu thuế TNCN (Mẫu 2)', '07-bao-cao/thue-tncn-mau-2.html', 'receipt_long'],
-      ['Tổng hợp lương năm', '07-bao-cao/tong-hop-luong-nam.html', 'calendar_month'],
-      ['Nhân sự đi muộn', '07-bao-cao/nhan-su-di-muon.html', 'schedule'],
-      ['Tổng hợp chấm công tháng', '07-bao-cao/tong-hop-cham-cong-thang.html', 'calendar_view_month'],
-      ['Tổng hợp chấm công năm', '07-bao-cao/tong-hop-cham-cong-nam.html', 'date_range'],
-      ['Tổng hợp nghỉ phép năm', '07-bao-cao/tong-hop-nghi-phep-nam.html', 'beach_access'],
-      ['Báo cáo đổi ca', '07-bao-cao/bao-cao-doi-ca.html', 'published_with_changes'],
-      ['Hồ sơ tuyển dụng', '07-bao-cao/bao-cao-ho-so-tuyen-dung.html', 'how_to_reg'],
-      ['NS chưa tham gia đào tạo', '07-bao-cao/ns-chua-tham-gia-dao-tao.html', 'person_alert'],
-      ['NS đã có chứng chỉ', '07-bao-cao/da-co-chung-chi.html', 'verified'],
-      ['Hết hạn chứng chỉ', '07-bao-cao/het-han-chung-chi.html', 'event_busy'],
-      ['Tra cứu học viên', '07-bao-cao/tra-cuu-hoc-vien.html', 'manage_search']
-    ]],
-    ['DANH MỤC', 'folder_open', [
-      ['Địa lý hành chính', '08-danh-muc/dia-ly-hanh-chinh.html', 'map'],
-      ['Địa điểm làm việc', '08-danh-muc/dia-diem-lam-viec.html', 'pin_drop'],
-      ['Ca làm việc', '08-danh-muc/ca-lam-viec.html', 'schedule'],
-      ['Chức danh', '08-danh-muc/chuc-danh.html', 'work'],
-      ['Chức vụ', '08-danh-muc/chuc-vu.html', 'military_tech'],
-      ['Tham số nhóm chức vụ', '08-danh-muc/tham-so-nhom-chuc-vu.html', 'tune'],
-      ['Loại nghỉ', '08-danh-muc/loai-nghi.html', 'beach_access'],
-      ['Loại quyết định', '08-danh-muc/loai-quyet-dinh.html', 'gavel'],
-      ['Loại làm thêm', '08-danh-muc/loai-lam-them.html', 'more_time'],
-      ['Ngạch bậc lương', '08-danh-muc/ngach-bac-luong.html', 'stairs'],
-      ['Bảng lương', '08-danh-muc/danh-muc-bang-luong.html', 'payments'],
-      ['Khu vực', '08-danh-muc/khu-vuc.html', 'map'],
-      ['Bệnh viện (KCB)', '08-danh-muc/benh-vien.html', 'local_hospital']
-    ]],
-    ['HỆ THỐNG', 'settings', [
-      ['Phân quyền người dùng', '09-he-thong/phan-quyen-nguoi-dung.html', 'admin_panel_settings'],
-      ['Quản lý thông báo', '09-he-thong/quan-ly-thong-bao.html', 'notifications'],
-      ['Nhập dữ liệu Excel', '09-he-thong/nhap-du-lieu-excel.html', 'upload_file'],
-      ['Cấu hình hệ thống', '09-he-thong/cau-hinh-he-thong.html', 'settings'],
-      ['Nhật ký đăng nhập', '09-he-thong/nhat-ky-dang-nhap.html', 'history'],
-      ['Nhật ký đổi ca phòng ban', '09-he-thong/nhat-ky-doi-ca-phong-ban.html', 'swap_horiz'],
-      ['Nhật ký đổi ca nhân sự', '09-he-thong/nhat-ky-doi-ca-nhan-su.html', 'sync_alt'],
-      ['Nhật ký đổi mã nhân sự', '09-he-thong/nhat-ky-doi-ma-nhan-su.html', 'tag'],
-      ['Nhật ký chỉnh sửa dữ liệu', '09-he-thong/nhat-ky-chinh-sua-du-lieu.html', 'edit_note'],
-      ['Đổi mật khẩu', '09-he-thong/doi-mat-khau.html', 'lock_reset', ['09-he-thong/doi-mat-khau-B-tren-nen-dashboard.html', '09-he-thong/doi-mat-khau-xac-nhan-2-buoc.html']],
-      ['Mật khẩu kỹ thuật', '09-he-thong/mat-khau-ky-thuat.html', 'key'],
-      ['Mật khẩu xác nhận', '09-he-thong/mat-khau-xac-nhan.html', 'verified_user']
-    ]]
+    { g: 'Hệ thống', items: [
+      P('Cấu hình', [
+        L('Cấu hình hệ thống', '09-he-thong/cau-hinh-he-thong.html', ['03-nhan-su/thong-tin-don-vi.html', '05-luong/tham-so-luong.html', '08-danh-muc/tham-so-nhom-chuc-vu.html']),
+        L('Khai báo người dùng', '09-he-thong/phan-quyen-nguoi-dung.html'),
+        P('Dữ liệu', [
+          L('Nhập dữ liệu từ Excel', '09-he-thong/nhap-du-lieu-excel.html'),
+          L('Xuất dữ liệu ra Excel', null)
+        ]),
+        P('Nhật ký', [
+          L('Báo cáo đổi ca', '07-bao-cao/bao-cao-doi-ca.html', ['09-he-thong/nhat-ky-doi-ca-phong-ban.html', '09-he-thong/nhat-ky-doi-ca-nhan-su.html']),
+          L('Đổi mã nhân sự', '09-he-thong/nhat-ky-doi-ma-nhan-su.html'),
+          L('Nhật ký đăng nhập', '09-he-thong/nhat-ky-dang-nhap.html'),
+          L('Nhật ký dữ liệu', '09-he-thong/nhat-ky-chinh-sua-du-lieu.html')
+        ])
+      ], 'settings'),
+      P('Danh mục', [
+        P('Danh mục Công việc', [
+          L('Chức vụ', '08-danh-muc/chuc-vu.html'),
+          L('Nhóm dự án', null),
+          L('Nghề nghiệp', null),
+          L('Làm thêm giờ', '08-danh-muc/loai-lam-them.html')
+        ]),
+        P('Danh mục Đào tạo', [
+          L('Hệ đào tạo', null), L('Trường đào tạo', null), L('Học vấn', null), L('Học vị', null), L('Loại bằng', null),
+          L('Chuyên ngành', null), L('Chứng chỉ', null), L('Ngoại ngữ', null), L('Xếp loại đào tạo', null)
+        ]),
+        P('Danh mục Địa lý', [
+          L('Quốc gia', null),
+          L('Khu vực', '08-danh-muc/khu-vuc.html'),
+          L('Địa lý', '08-danh-muc/dia-ly-hanh-chinh.html'),
+          L('Bệnh viện', '08-danh-muc/benh-vien.html'),
+          L('Ngân hàng', null)
+        ]),
+        P('Tôn giáo, Chính trị', [
+          L('Đối tượng', null), L('Chính trị', null), L('Dân tộc', null), L('Tôn giáo', null), L('Quan hệ', null)
+        ]),
+        P('Hợp đồng, Quyết định', [
+          L('Hợp đồng lao động', null),
+          L('Loại quyết định', '08-danh-muc/loai-quyet-dinh.html'),
+          L('Cấp quyết định', null),
+          L('Ngạch lương', '08-danh-muc/ngach-bac-luong.html')
+        ])
+      ], 'menu'),
+      P('Sơ đồ tổ chức', [
+        L('Công ty', null),
+        L('Chi nhánh', null),
+        L('Phòng ban/Dự án', null),
+        L('Bộ phận', '03-nhan-su/co-cau-to-chuc.html'),
+        L('Định biên', '03-nhan-su/dinh-bien-nhan-su.html')
+      ], 'account_tree'),
+      L('Thông báo', '09-he-thong/quan-ly-thong-bao.html', [], 'sms')
+    ] },
+    { g: 'Nhân sự', items: [
+      L('Tra cứu', '03-nhan-su/danh-sach-nhan-su.html', ['03-nhan-su/ho-so-nhan-su-A-ly-lich.html', '03-nhan-su/ho-so-nhan-su-B-tab-doc-tuong-tac.html', '03-nhan-su/ho-so-nhan-su-C-all-in-one.html'], 'search'),
+      P('Quyết định', [
+        L('Thử thách', '03-nhan-su/thu-thach-thu-viec.html'),
+        L('QĐ nghỉ việc, nghỉ hưu', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('Quyết định điều chuyển', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('QĐ bổ nhiệm, miễn nhiệm', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('Quyết định điều chỉnh lương', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('Quyết định khen thưởng', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('Quyết định kỷ luật', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('Quyết định thưởng NSLD', '03-nhan-su/danh-sach-quyet-dinh.html'),
+        L('Nhân sự nghỉ việc', '03-nhan-su/nghi-viec-ban-giao.html')
+      ], 'description'),
+      P('Hợp đồng lao động', [
+        L('Hợp đồng thử việc', '03-nhan-su/hop-dong-lao-dong.html'),
+        L('Hợp đồng thời hạn', '03-nhan-su/hop-dong-lao-dong.html'),
+        L('Hợp đồng không thời hạn', '03-nhan-su/hop-dong-lao-dong.html'),
+        L('Phụ lục hợp đồng', '03-nhan-su/hop-dong-lao-dong.html')
+      ], 'contact_page'),
+      P('Đơn xin nghỉ', [
+        L('Đăng ký nghỉ', '04-cham-cong/dang-ky-nghi-phep.html'),
+        L('Nghỉ sinh', '03-nhan-su/nghi-sinh-thai-san.html')
+      ], 'edit_square'),
+      P('Tuyển dụng', [
+        L('Kênh tuyển dụng', null),
+        L('Nguồn tuyển dụng', null),
+        L('Kế hoạch tuyển dụng', '06-tuyen-dung-dao-tao/ke-hoach-tuyen-dung.html'),
+        L('Hồ sơ tuyển dụng', '06-tuyen-dung-dao-tao/ho-so-ung-vien-pipeline.html'),
+        L('Báo cáo tuyển dụng', '07-bao-cao/bao-cao-ho-so-tuyen-dung.html')
+      ], 'assignment_ind'),
+      P('Đào tạo', [
+        L('DM Chức danh', '08-danh-muc/chuc-danh.html'),
+        L('DM Khóa học', '06-tuyen-dung-dao-tao/danh-muc-khoa-dao-tao.html'),
+        L('DM Giảng viên', '06-tuyen-dung-dao-tao/danh-muc-giang-vien.html'),
+        P('Các danh mục khác', [
+          L('Nhân sự đăng ký đào tạo', '06-tuyen-dung-dao-tao/dang-ky-xet-duyet-dao-tao.html'),
+          L('DM Nội dung đào tạo', '06-tuyen-dung-dao-tao/khung-dao-tao-theo-chuc-danh.html')
+        ]),
+        P('Quản lí lớp học - khóa học', [
+          L('Thông báo', '06-tuyen-dung-dao-tao/thong-bao-chieu-sinh.html'),
+          L('Lớp đào tạo', '06-tuyen-dung-dao-tao/lop-dao-tao.html'),
+          L('Lịch học', '06-tuyen-dung-dao-tao/lich-dao-tao.html'),
+          L('Học viên', '07-bao-cao/tra-cuu-hoc-vien.html'),
+          L('Tài liệu bài giảng', '06-tuyen-dung-dao-tao/danh-muc-tai-lieu-dao-tao.html'),
+          L('Video bài giảng', '06-tuyen-dung-dao-tao/danh-muc-video-dao-tao.html')
+        ]),
+        L('Quản lí Văn bằng,CC,CN', '06-tuyen-dung-dao-tao/danh-muc-chung-chi-dao-tao.html'),
+        P('Thống kê tra cứu', [
+          L('Nhân sự chưa tham gia ĐT', '07-bao-cao/ns-chua-tham-gia-dao-tao.html'),
+          L('Nhân sự đã có chứng chỉ', '07-bao-cao/da-co-chung-chi.html'),
+          L('Nhân sự hết hạn chứng chỉ', '07-bao-cao/het-han-chung-chi.html')
+        ])
+      ], 'school'),
+      P('Báo cáo', [
+        L('Diễn biến nhân sự', '07-bao-cao/dien-bien-nhan-su.html'),
+        L('Thống kê tỷ lệ nhân sự', '07-bao-cao/thong-ke-ty-le-nhan-su.html'),
+        L('Danh sách nhân sự mới', '07-bao-cao/nhan-su-moi.html'),
+        L('Danh sách hết hạn hợp đồng', '07-bao-cao/het-han-hop-dong.html'),
+        L('Danh sách nhân sự nghỉ việc', '07-bao-cao/nhan-su-nghi-viec.html'),
+        L('Danh sách nhân sự sinh nhật', '07-bao-cao/sinh-nhat.html'),
+        L('Danh sách quan hệ vợ chồng', '07-bao-cao/quan-he-vo-chong.html'),
+        L('Danh sách tình trạng hôn nhân', '07-bao-cao/tinh-trang-hon-nhan.html'),
+        L('Danh sách con nhân sự', '07-bao-cao/con-nhan-vien.html'),
+        L('Nhân sự hết thử việc chưa ký HĐ', '07-bao-cao/het-thu-viec-chua-ky-hd.html'),
+        L('Báo cáo tổng hợp nghỉ phép năm', '07-bao-cao/tong-hop-nghi-phep-nam.html')
+      ], 'assessment'),
+      P('Bảo hiểm xã hội', [
+        L('Báo cáo BHXH', '07-bao-cao/bao-hiem-xa-hoi.html', ['07-bao-cao/het-han-bhyt.html']),
+        L('Báo tăng BHXH', '07-bao-cao/bao-tang-bhxh.html'),
+        L('Báo giảm BHXH', '07-bao-cao/bao-giam-bhxh.html'),
+        L('Nhật ký tăng/giảm BHXH', '07-bao-cao/nhat-ky-tang-giam-bhxh.html')
+      ], 'local_hospital')
+    ] },
+    { g: 'Chấm công', items: [
+      P('Ca làm việc', [
+        L('Khai báo ca', '08-danh-muc/ca-lam-viec.html'),
+        L('Phân ca làm việc', '04-cham-cong/phan-ca.html', ['04-cham-cong/gan-ca-lam-viec.html']),
+        L('Địa điểm làm việc', '08-danh-muc/dia-diem-lam-viec.html'),
+        L('Gán điểm làm việc', '04-cham-cong/gan-dia-diem-lam-viec.html'),
+        L('Nhập chấm công thủ công', '04-cham-cong/cham-cong-thu-cong.html')
+      ], 'today'),
+      L('Làm thêm giờ', '04-cham-cong/lam-them-gio-ot.html', [], 'edit_calendar'),
+      P('Báo cáo chấm công', [
+        L('Tổng hợp nhân sự đi muộn', '07-bao-cao/nhan-su-di-muon.html'),
+        L('Tổng hợp chấm công tháng', '07-bao-cao/tong-hop-cham-cong-thang.html'),
+        L('Tổng hợp chấm công năm', '07-bao-cao/tong-hop-cham-cong-nam.html')
+      ], 'assessment')
+    ] },
+    { g: 'Tiền lương', items: [
+      L('Tổng hợp chi phí', '05-luong/tong-hop-chi-phi.html', [], 'event_available'),
+      P('Bảng lương', [
+        L('Thông tin lương', '05-luong/thong-tin-luong-ngach-bac.html'),
+        L('Giảm trừ gia cảnh', '05-luong/giam-tru-gia-canh.html'),
+        L('Tính lương tháng', '05-luong/bang-tinh-luong-thang.html', ['08-danh-muc/danh-muc-bang-luong.html']),
+        L('In bảng lương', '05-luong/in-phieu-luong.html')
+      ], 'request_quote'),
+      P('Báo cáo', [
+        L('Tổng hợp lương tháng', '07-bao-cao/tong-hop-luong-thang.html'),
+        L('Tổng hợp lương năm', '07-bao-cao/tong-hop-luong-nam.html'),
+        L('Biểu thuế TNCN (Mẫu 1)', '07-bao-cao/thue-tncn-mau-1.html'),
+        L('Biểu thuế TNCN (Mẫu 2)', '07-bao-cao/thue-tncn-mau-2.html'),
+        L('Chuyển khoản hoặc tiền mặt', '07-bao-cao/chuyen-khoan-tien-mat.html')
+      ], 'assessment')
+    ] },
+    { g: 'Xét duyệt', items: [
+      P('Nhân sự', [
+        L('Thông tin nhân sự', '03-nhan-su/xet-duyet-thong-tin-nhan-su.html'),
+        L('Quan hệ nhân sự', '03-nhan-su/xet-duyet-quan-he-nhan-su.html'),
+        L('Đề nghị', '03-nhan-su/tra-cuu-de-nghi.html'),
+        L('Đổi ca', '03-nhan-su/xet-duyet-doi-ca.html')
+      ], 'fact_check')
+    ] }
   ];
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
   function safe(fn, dflt) { try { return fn(); } catch (e) { return dflt; } }
 
   var curPath = decodeURIComponent(location.pathname).replace(/\\/g, '/');
-  function isActive(item) {
-    var all = [item[1]].concat(item[3] || []);
-    for (var i = 0; i < all.length; i++) { if (curPath.slice(-all[i].length) === all[i]) return true; }
+  function matches(it) {
+    var all = [it.p].concat(it.alt || []);
+    for (var i = 0; i < all.length; i++) { if (all[i] && curPath.slice(-all[i].length) === all[i]) return true; }
     return false;
   }
 
@@ -141,21 +198,38 @@
   }
 
   function build(sb) {
-    var saved = safe(function () { return JSON.parse(localStorage.getItem('hrm-nav-groups') || '{}'); }, {});
-    var html = '<a class="sb-brand" href="' + ROOT + 'index.html" title="Thư viện màn hình">' +
-      '<img alt="HRM" src="' + ROOT + 'shared/logo.png" style="height:34px"><span><b>HRM</b><small>Quản trị Nhân sự</small></span></a>' +
+    var saved = safe(function () { return JSON.parse(localStorage.getItem('hrm-nav-open') || '{}'); }, {});
+    var activeFound = false;
+
+    // đánh dấu mục đang xem (chỉ MỘT mục: mục đầu tiên khớp) + các cha chứa nó
+    function mark(items) {
+      var has = false;
+      items.forEach(function (it) {
+        if (it.ch) { it.hasActive = mark(it.ch); if (it.hasActive) has = true; }
+        else if (!activeFound && it.p && matches(it)) { it.active = true; activeFound = true; has = true; }
+      });
+      return has;
+    }
+    MENU.forEach(function (g) { g.hasActive = mark(g.items); });
+
+    function node(it, level, key) {
+      var ic = level === 0 ? '<span class="ic" aria-hidden="true">' + esc(it.ic || it.i || 'circle') + '</span>' : '';
+      if (it.ch) {
+        var k = key + '/' + it.t, open = it.hasActive || saved[k] === true;
+        return '<div class="sb-node' + (open ? ' open' : '') + (it.hasActive ? ' has-active' : '') + '" data-k="' + esc(k) + '">' +
+          '<button type="button" class="sb-row lv' + level + '" aria-expanded="' + open + '">' + ic + '<span class="tx">' + esc(it.t) + '</span><span class="caret" aria-hidden="true">arrow_drop_down</span></button>' +
+          '<div class="sb-sub">' + it.ch.map(function (c) { return node(c, level + 1, k); }).join('') + '</div></div>';
+      }
+      if (!it.p) return '<span class="sb-link lv' + level + ' disabled" title="Có ở app thật — chưa có mockup">' + ic + '<span class="tx">' + esc(it.t) + '</span></span>';
+      return '<a class="sb-link lv' + level + (it.active ? ' active' : '') + '" href="' + ROOT + it.p + '"' + (it.active ? ' aria-current="page"' : '') + '>' + ic + '<span class="tx">' + esc(it.t) + '</span></a>';
+    }
+
+    var html = '<a class="sb-brand" href="' + ROOT + '02-dashboard/tong-quan-A.html" title="Trang chủ">' +
+      '<img alt="HRM" src="' + ROOT + 'shared/logo.png" style="height:38px"><span><b>HRM</b><small>Quản trị Nhân sự</small></span></a>' +
       '<div class="sb-scroll"><nav aria-label="Menu chính">';
     MENU.forEach(function (g, gi) {
-      var hasActive = g[2].some(isActive);
-      var open = hasActive || saved[gi] === true;
-      html += '<div class="sb-group' + (open ? '' : ' closed') + (hasActive ? ' has-active' : '') + '" data-g="' + gi + '">' +
-        '<button type="button" class="sb-ghead" aria-expanded="' + open + '"><span>' + esc(g[0]) + '</span><span class="chev" aria-hidden="true">expand_more</span></button><div class="sb-items">';
-      g[2].forEach(function (it) {
-        var act = isActive(it);
-        html += '<a class="sb-link' + (act ? ' active' : '') + '" href="' + ROOT + it[1] + '"' + (act ? ' aria-current="page"' : '') + '>' +
-          '<span class="ic" aria-hidden="true">' + it[2] + '</span><span class="tx">' + esc(it[0]) + '</span></a>';
-      });
-      html += '</div></div>';
+      if (gi) html += '<hr class="sb-hr">';
+      html += '<div class="sb-gh">' + esc(g.g) + '</div>' + g.items.map(function (it) { return node(it, 0, g.g); }).join('');
     });
     html += '</nav></div><div class="sb-foot">' +
       '<a class="sb-link" href="' + ROOT + 'index.html"><span class="ic" aria-hidden="true">apps</span><span class="tx">Thư viện màn hình</span></a>' +
@@ -163,13 +237,13 @@
     sb.innerHTML = html;
 
     sb.addEventListener('click', function (e) {
-      var head = e.target.closest ? e.target.closest('.sb-ghead') : null;
-      if (!head) return;
-      var grp = head.parentNode, closed = grp.classList.toggle('closed');
-      head.setAttribute('aria-expanded', String(!closed));
-      var st = safe(function () { return JSON.parse(localStorage.getItem('hrm-nav-groups') || '{}'); }, {});
-      st[grp.getAttribute('data-g')] = !closed;
-      safe(function () { localStorage.setItem('hrm-nav-groups', JSON.stringify(st)); });
+      var row = e.target.closest ? e.target.closest('.sb-row') : null;
+      if (!row) return;
+      var nd = row.parentNode, open = nd.classList.toggle('open');
+      row.setAttribute('aria-expanded', String(open));
+      var st = safe(function () { return JSON.parse(localStorage.getItem('hrm-nav-open') || '{}'); }, {});
+      st[nd.getAttribute('data-k')] = open;
+      safe(function () { localStorage.setItem('hrm-nav-open', JSON.stringify(st)); });
     });
 
     var sc = sb.querySelector('.sb-scroll'), act = sb.querySelector('.sb-link.active');
@@ -177,7 +251,6 @@
     if (!isNaN(y)) sc.scrollTop = y;
     if (act) { var r = act.getBoundingClientRect(), sr = sc.getBoundingClientRect(); if (r.top < sr.top || r.bottom > sr.bottom) sc.scrollTop = act.offsetTop - sc.clientHeight / 2; }
     sc.addEventListener('scroll', function () { safe(function () { sessionStorage.setItem('hrm-nav-scroll', String(sc.scrollTop)); }); });
-    // lưu vị trí cuộn ngay trước khi rời trang
     sb.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) safe(function () { sessionStorage.setItem('hrm-nav-scroll', String(sc.scrollTop)); }); });
   }
 
