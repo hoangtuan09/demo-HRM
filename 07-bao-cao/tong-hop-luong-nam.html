@@ -21,19 +21,23 @@ window.HRM_PAGE = {
   search: "Tìm kiếm báo cáo, nhân sự, phòng ban...",
   breadcrumb: ["Báo cáo", "Lương năm"],
   title: "Tổng hợp lương năm",
-  stats: [
-    { label: "Tổng quỹ lương năm", value: "24,6 tỷ", sub: "toàn đơn vị năm 2025", icon: "payments", tone: "primary" },
-    { label: "Thực lĩnh bình quân", value: "16.020.000", sub: "đồng/người/tháng", icon: "account_balance_wallet", tone: "success" },
-    { label: "Số CBNV", value: "128", sub: "có phát sinh lương", icon: "groups", tone: "info" },
-    { label: "Tháng đã chốt lương", value: "10/12", sub: "kỳ lương năm 2025", icon: "lock", tone: "warning" }
-  ],
   filters: [
-    { label: "Năm", type: "select", options: ["2025", "2024", "2023"] },
-    { label: "Đơn vị", type: "select", options: ["Toàn công ty", "BQL Tòa nhà Keangnam", "BQL Tòa Handico", "TTTM Indochina"] },
-    { label: "Phòng ban/Dự án", type: "select", options: ["Tất cả phòng ban"] }
+    { label: "Năm", type: "select", options: ["2017","2018","2019","2020","2021","2022","2023","2024","2025","2026","2027"] },
+    { label: "Đơn vị", type: "select", options: ["Toàn bộ...", "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)", "Chi nhánh miền Bắc", "Chi nhánh miền Nam"] },
+    { label: "Phòng ban/Dự án", type: "select", options: ["Toàn bộ...", "Ban quản lý Keangnam Landmark 72", "Ban quản lý Handico Tower", "Phòng Hành chính - Nhân sự"] }
   ],
   gear: true,
-  serverColumns: "BC_TongHopLuongNam",
+  columns: [
+    { title: "STT", field: "stt", align: "center", width: 60 },
+    { title: "Phòng ban/Dự án", field: "pb" },
+    { title: "Đơn vị", field: "dv" }
+  ],
+  rows: [
+    { stt: 1, pb: "Ban quản lý Keangnam Landmark 72", dv: "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)" },
+    { stt: 2, pb: "Ban quản lý Handico Tower", dv: "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)" },
+    { stt: 3, pb: "Phòng Hành chính - Nhân sự", dv: "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)" }
+  ],
+  total: 3,
   toolbar: [
     { label: "Lọc dữ liệu", icon: "filter_alt", kind: "find" },
     { label: "Xuất Excel", icon: "file_download", kind: "export" },

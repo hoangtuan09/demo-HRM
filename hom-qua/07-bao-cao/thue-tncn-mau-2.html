@@ -20,19 +20,12 @@
 window.HRM_PAGE = {
   search: "Tìm kiếm báo cáo, nhân sự, phòng ban...",
   breadcrumb: ["Báo cáo", "Biểu thuế TNCN (Mẫu 2)"],
-  title: "Biểu thuế TNCN (Mẫu 2)",
-  desc: "Bảng kê giảm trừ gia cảnh cho người phụ thuộc của cán bộ nhân viên theo năm, phục vụ quyết toán thuế thu nhập cá nhân.",
-  stats: [
-    { label: "Người nộp thuế", value: "186", sub: "có người phụ thuộc", icon: "badge", tone: "primary" },
-    { label: "Người phụ thuộc", value: "274", sub: "được giảm trừ", icon: "family_restroom", tone: "info" },
-    { label: "Tổng tiền GTGC", value: "12,6 tỷ", sub: "trong năm", icon: "payments", tone: "success" },
-    { label: "Số tháng GTGC TB", value: "10,4", sub: "tháng/người", icon: "calendar_month", tone: "warning" }
-  ],
+  title: "Biểu thuế TNCN (Mẫu 2)",
   filters: [
-    { label: "Năm", type: "select", options: ["2025", "2024", "2023"] },
-    { label: "Đơn vị", type: "select", options: ["Toàn công ty", "BQL Tòa nhà Keangnam", "BQL Tòa Handico", "TTTM Indochina"] },
-    { label: "Phòng ban/Dự án", type: "select", options: ["Tất cả phòng ban"] },
-    { label: "Bộ phận", type: "select", options: ["Tất cả bộ phận"] }
+    { label: "Năm", type: "select", options: ["2017","2018","2019","2020","2021","2022","2023","2024","2025","2026","2027"] },
+    { label: "Đơn vị", type: "select", options: ["Toàn bộ...", "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)", "Chi nhánh miền Bắc", "Chi nhánh miền Nam"] },
+    { label: "Phòng ban/Dự án", type: "select", options: ["Toàn bộ...", "Ban quản lý Keangnam Landmark 72", "Ban quản lý Handico Tower", "Phòng Hành chính - Nhân sự"] },
+    { label: "Bộ phận", type: "select", options: ["Toàn bộ...", "Tổ Kỹ thuật", "Tổ An ninh", "Tổ Lễ tân"] }
   ],
   gear: true,
   columns: [
@@ -47,8 +40,8 @@ window.HRM_PAGE = {
     { title: "Loại giấy tờ", field: "loaigt" },
     { title: "Số giấy tờ", field: "sogt" },
     { title: "Quan hệ với người nộp thuế", field: "quanhe", align: "center" },
-    { title: "Từ tháng (giảm trừ)", field: "tuthang", align: "center" },
-    { title: "Đến tháng (giảm trừ)", field: "denthang", align: "center" },
+    { title: "Từ tháng", field: "tuthang", group: "Thời gian tính giảm trừ", align: "center" },
+    { title: "Đến tháng", field: "denthang", group: "Thời gian tính giảm trừ", align: "center" },
     { title: "Mã loại giấy tờ", field: "maloaigt", align: "center" },
     { title: "Mã quan hệ với người nộp thuế", field: "maquanhe", align: "center" },
     { title: "Số người GTGC", field: "songuoi", align: "center" },
@@ -62,7 +55,7 @@ window.HRM_PAGE = {
     { stt: 4, ma: "NV0091", hoten: "Phạm Thị Dung", mst: "8045678901", hotenNPT: "Phạm Anh Khôi", nsNPT: "30/11/2020", mstNPT: "8098765004", quoctich: "Việt Nam", loaigt: "Giấy khai sinh", sogt: "001-20-045678", quanhe: "Con", tuthang: "01/2025", denthang: "12/2025", maloaigt: "KS", maquanhe: "01", songuoi: 1, sothang: 12, sotien: 53000000 },
     { stt: 5, ma: "NV0120", hoten: "Vũ Thanh Thảo", mst: "8056789012", hotenNPT: "Vũ Hà My", nsNPT: "05/07/2013", mstNPT: "8098765005", quoctich: "Việt Nam", loaigt: "Giấy khai sinh", sogt: "001-13-056789", quanhe: "Con", tuthang: "01/2025", denthang: "12/2025", maloaigt: "KS", maquanhe: "01", songuoi: 1, sothang: 12, sotien: 53000000 }
   ],
-  total: 274,
+  total: 5,
   toolbar: [
     { label: "Lọc dữ liệu", icon: "filter_alt", kind: "find" },
     { label: "Xuất Excel", icon: "file_download", kind: "export" }
