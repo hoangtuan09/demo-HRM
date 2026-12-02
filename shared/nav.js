@@ -49,7 +49,7 @@
           L('Đối tượng', '08-danh-muc/doi-tuong.html'), L('Chính trị', '08-danh-muc/chinh-tri.html'), L('Dân tộc', '08-danh-muc/dan-toc.html'), L('Tôn giáo', '08-danh-muc/ton-giao.html'), L('Quan hệ', '08-danh-muc/quan-he.html')
         ]),
         P('Hợp đồng, Quyết định', [
-          L('Hợp đồng lao động', null),
+          L('Hợp đồng lao động', '08-danh-muc/hop-dong-lao-dong.html'),
           L('Loại quyết định', '08-danh-muc/loai-quyet-dinh.html'),
           L('Cấp quyết định', '08-danh-muc/cap-quyet-dinh.html'),
           L('Ngạch lương', '08-danh-muc/ngach-bac-luong.html')

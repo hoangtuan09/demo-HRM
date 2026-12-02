@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Danh mục hợp đồng lao động — HRM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../shared/tw-config.js"></script>
+<link rel="stylesheet" href="../shared/nav.css"/>
+<link rel="stylesheet" href="../shared/fix.css"/>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+<aside id="app-sidebar" data-mode="fixed" data-old-w="256"></aside>
+<div class="pl-64"><div id="page-root"></div></div>
+<script>
+window.HRM_PAGE = {
+  search: "Tìm kiếm...",
+  breadcrumb: ["Bàn làm việc", "Danh mục hợp đồng lao động"],
+  title: "Danh mục hợp đồng lao động",
+  headerActions: [ { label: "Thêm mới", icon: "add", primary: true } ],
+  filters: [
+    { label: "Tình trạng", type: "select", options: ["Toàn bộ", "Đang dùng", "Tạm khóa"] },
+    { label: "", type: "search", placeholder: "Tìm kiếm", width: "w-72" }
+  ],
+  columns: [
+    { title: "STT", field: "stt", align: "center", width: 60 },
+    { title: "Mã", field: "ma", kind: "link" },
+    { title: "Tên", field: "ten", kind: "strong" },
+    { title: "Thời hạn", field: "thoiHan" },
+    { title: "Tình trạng", field: "trangThai", kind: "toggle", align: "center" },
+    { title: "Chỉnh sửa", field: "", kind: "actions", align: "center", actions: ["edit", "delete"] }
+  ],
+  rows: [
+    { stt: 1, ma: "HDTV", ten: "Hợp đồng thử việc", thoiHan: "2 Tháng", trangThai: true },
+    { stt: 2, ma: "HD12", ten: "Hợp đồng lao động 12 tháng", thoiHan: "12 Tháng", trangThai: true },
+    { stt: 3, ma: "HD36", ten: "Hợp đồng lao động 36 tháng", thoiHan: "36 Tháng", trangThai: true },
+    { stt: 4, ma: "HDKTH", ten: "Hợp đồng lao động không xác định thời hạn", thoiHan: "Không thời hạn", trangThai: true }
+  ],
+  total: 4,
+  form: {
+    title: "Thêm mới", saveFirst: true, wide: false,
+    sections: [ { title: "", fields: [
+      { label: "Mã", required: true, type: "text", span: 2, hint: "Tối đa 10 ký tự" },
+      { label: "Tên", required: true, type: "text", span: 2, hint: "Tối đa 100 ký tự" },
+      { label: "Có thời hạn", type: "checkbox", span: 2, value: true },
+      { label: "Thời hạn (tháng)", type: "number", span: 2 },
+      { label: "Vị trí", type: "number", span: 2, hint: "Số nguyên dương < 32767" }
+    ] } ]
+  }
+};
+
+</script>
+<script src="../shared/page.js"></script>
+<script src="../shared/nav.js"></script>
+</body>
+</html>
