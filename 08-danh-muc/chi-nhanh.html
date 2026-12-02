@@ -17,7 +17,164 @@
 <aside id="app-sidebar" data-mode="fixed" data-old-w="256"></aside>
 <div class="pl-64"><div id="page-root"></div></div>
 <script>
-window.HRM_PAGE = [object Object];
+window.HRM_PAGE = {
+  "search": "Tìm kiếm...",
+  "breadcrumb": [
+    "Bàn làm việc",
+    "Danh mục chi nhánh"
+  ],
+  "title": "Danh mục chi nhánh",
+  "headerActions": [
+    {
+      "label": "Thêm mới",
+      "icon": "add",
+      "primary": true
+    },
+    {
+      "label": "Xuất Excel",
+      "icon": "download"
+    }
+  ],
+  "filters": [
+    {
+      "label": "Tình trạng",
+      "type": "select",
+      "options": [
+        "Toàn bộ",
+        "Đang dùng",
+        "Tạm khóa"
+      ]
+    },
+    {
+      "label": "",
+      "type": "search",
+      "placeholder": "Tìm kiếm",
+      "width": "w-72"
+    },
+    {
+      "label": "Công ty",
+      "type": "select",
+      "options": [
+        "Tất cả",
+        "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "title": "STT",
+      "field": "stt",
+      "align": "center",
+      "width": 60
+    },
+    {
+      "title": "Mã",
+      "field": "ma",
+      "kind": "link"
+    },
+    {
+      "title": "Tên",
+      "field": "ten",
+      "kind": "strong"
+    },
+    {
+      "title": "Điện thoại",
+      "field": "dienThoai"
+    },
+    {
+      "title": "Công ty",
+      "field": "congTy"
+    },
+    {
+      "title": "Chỉnh sửa",
+      "field": "",
+      "kind": "actions",
+      "align": "center",
+      "actions": [
+        "edit",
+        "delete"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "stt": 1,
+      "ma": "CN01",
+      "ten": "Chi nhánh Hà Nội",
+      "dienThoai": "024 3xxx xxxx",
+      "congTy": "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)"
+    },
+    {
+      "stt": 2,
+      "ma": "CN02",
+      "ten": "Chi nhánh Đà Nẵng",
+      "dienThoai": "0236 3xxx xxx",
+      "congTy": "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)"
+    },
+    {
+      "stt": 3,
+      "ma": "CN03",
+      "ten": "Chi nhánh TP. Hồ Chí Minh",
+      "dienThoai": "028 3xxx xxxx",
+      "congTy": "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)"
+    }
+  ],
+  "total": 3,
+  "form": {
+    "title": "Thêm mới",
+    "saveFirst": true,
+    "wide": false,
+    "sections": [
+      {
+        "title": "",
+        "fields": [
+          {
+            "label": "Mã",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 15 ký tự"
+          },
+          {
+            "label": "Tên",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 100 ký tự"
+          },
+          {
+            "label": "Điện thoại",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 20 ký tự"
+          },
+          {
+            "label": "Vị trí",
+            "type": "number",
+            "span": 2
+          },
+          {
+            "label": "Công ty",
+            "required": true,
+            "type": "select",
+            "span": 4,
+            "options": [
+              "",
+              "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)"
+            ]
+          },
+          {
+            "label": "Địa chỉ",
+            "type": "text",
+            "span": 4,
+            "hint": "Tối đa 100 ký tự"
+          }
+        ]
+      }
+    ]
+  }
+};
 
 </script>
 <script src="../shared/page.js"></script>

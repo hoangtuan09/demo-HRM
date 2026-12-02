@@ -17,7 +17,237 @@
 <aside id="app-sidebar" data-mode="fixed" data-old-w="256"></aside>
 <div class="pl-64"><div id="page-root"></div></div>
 <script>
-window.HRM_PAGE = [object Object];
+window.HRM_PAGE = {
+  "search": "Tìm kiếm...",
+  "breadcrumb": [
+    "Bàn làm việc",
+    "Danh mục Phòng ban/Dự án"
+  ],
+  "title": "Danh mục Phòng ban/Dự án",
+  "headerActions": [
+    {
+      "label": "Thêm mới",
+      "icon": "add",
+      "primary": true
+    },
+    {
+      "label": "Xuất Excel",
+      "icon": "download"
+    }
+  ],
+  "filters": [
+    {
+      "label": "Tình trạng",
+      "type": "select",
+      "options": [
+        "Toàn bộ",
+        "Đang dùng",
+        "Dự án OFF"
+      ]
+    },
+    {
+      "label": "",
+      "type": "search",
+      "placeholder": "Tìm kiếm",
+      "width": "w-72"
+    },
+    {
+      "label": "Đơn vị",
+      "type": "select",
+      "options": [
+        "Tất cả",
+        "Chi nhánh Hà Nội",
+        "Chi nhánh Đà Nẵng",
+        "Chi nhánh TP. Hồ Chí Minh"
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "title": "STT",
+      "field": "stt",
+      "align": "center",
+      "width": 60
+    },
+    {
+      "title": "Mã",
+      "field": "ma",
+      "kind": "link"
+    },
+    {
+      "title": "Tên",
+      "field": "ten",
+      "kind": "strong"
+    },
+    {
+      "title": "Nhóm dự án",
+      "field": "nhomDA"
+    },
+    {
+      "title": "Đơn vị",
+      "field": "donVi"
+    },
+    {
+      "title": "Điện thoại",
+      "field": "dienThoai"
+    },
+    {
+      "title": "Tình trạng",
+      "field": "trangThai",
+      "kind": "toggle",
+      "align": "center"
+    },
+    {
+      "title": "Chỉnh sửa",
+      "field": "",
+      "kind": "actions",
+      "align": "center",
+      "actions": [
+        "edit",
+        "delete"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "stt": 1,
+      "ma": "PB001",
+      "ten": "Phòng Tổ chức - Hành chính",
+      "nhomDA": "",
+      "donVi": "Chi nhánh Hà Nội",
+      "dienThoai": "024 3xxx xxxx",
+      "trangThai": true
+    },
+    {
+      "stt": 2,
+      "ma": "PB002",
+      "ten": "Phòng Kế toán",
+      "nhomDA": "",
+      "donVi": "Chi nhánh Hà Nội",
+      "dienThoai": "024 3xxx xxxx",
+      "trangThai": true
+    },
+    {
+      "stt": 3,
+      "ma": "DA001",
+      "ten": "Tòa nhà văn phòng A",
+      "nhomDA": "Nhóm A1: Trụ sở, văn phòng",
+      "donVi": "Chi nhánh Hà Nội",
+      "dienThoai": "",
+      "trangThai": true
+    },
+    {
+      "stt": 4,
+      "ma": "DA002",
+      "ten": "Khu nhà ở B",
+      "nhomDA": "Nhóm B: Nhà Ở - Khoán trọn gói",
+      "donVi": "Chi nhánh Đà Nẵng",
+      "dienThoai": "",
+      "trangThai": false
+    }
+  ],
+  "total": 4,
+  "form": {
+    "title": "Thêm mới",
+    "saveFirst": true,
+    "wide": false,
+    "sections": [
+      {
+        "title": "",
+        "fields": [
+          {
+            "label": "Mã",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 10 ký tự"
+          },
+          {
+            "label": "Tên",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 50 ký tự"
+          },
+          {
+            "label": "Nhóm DA",
+            "type": "select",
+            "span": 2,
+            "options": [
+              "",
+              "Nhóm A1: Trụ sở, văn phòng",
+              "Nhóm A2: Logistic",
+              "Nhóm A3: Hợp đồng dịch vụ nhỏ lẻ",
+              "Nhóm B: Nhà Ở - Khoán trọn gói",
+              "Nhóm C: Nhà Ở - Hỗn hợp",
+              "Nhóm D: Nhà Ở- Thực thanh, Thực chi"
+            ]
+          },
+          {
+            "label": "Điện thoại",
+            "type": "text",
+            "span": 1,
+            "hint": "Tối đa 20 ký tự"
+          },
+          {
+            "label": "Vị trí",
+            "type": "number",
+            "span": 1
+          },
+          {
+            "label": "Công ty",
+            "required": true,
+            "type": "select",
+            "span": 2,
+            "options": [
+              "",
+              "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)"
+            ]
+          },
+          {
+            "label": "Đơn vị",
+            "required": true,
+            "type": "select",
+            "span": 2,
+            "options": [
+              "",
+              "Chi nhánh Hà Nội",
+              "Chi nhánh Đà Nẵng",
+              "Chi nhánh TP. Hồ Chí Minh"
+            ]
+          },
+          {
+            "label": "Khu vực",
+            "required": true,
+            "type": "select",
+            "span": 2,
+            "options": [
+              "",
+              "Khu vực 1",
+              "Khu vực 2"
+            ]
+          },
+          {
+            "label": "Địa chỉ",
+            "type": "text",
+            "span": 4,
+            "hint": "Tối đa 100 ký tự"
+          },
+          {
+            "label": "Nhân sự quản lý",
+            "type": "select",
+            "span": 4,
+            "options": [
+              "",
+              "Nguyễn Văn A",
+              "Trần Thị B"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+};
 
 </script>
 <script src="../shared/page.js"></script>

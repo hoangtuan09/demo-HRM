@@ -17,7 +17,136 @@
 <aside id="app-sidebar" data-mode="fixed" data-old-w="256"></aside>
 <div class="pl-64"><div id="page-root"></div></div>
 <script>
-window.HRM_PAGE = [object Object];
+window.HRM_PAGE = {
+  "search": "Tìm kiếm...",
+  "breadcrumb": [
+    "Bàn làm việc",
+    "Danh mục công ty"
+  ],
+  "title": "Danh mục công ty",
+  "headerActions": [
+    {
+      "label": "Thêm mới",
+      "icon": "add",
+      "primary": true
+    }
+  ],
+  "filters": [
+    {
+      "label": "Tình trạng",
+      "type": "select",
+      "options": [
+        "Toàn bộ",
+        "Đang dùng",
+        "Tạm khóa"
+      ]
+    },
+    {
+      "label": "",
+      "type": "search",
+      "placeholder": "Tìm kiếm",
+      "width": "w-72"
+    }
+  ],
+  "columns": [
+    {
+      "title": "STT",
+      "field": "stt",
+      "align": "center",
+      "width": 60
+    },
+    {
+      "title": "Mã",
+      "field": "ma",
+      "kind": "link"
+    },
+    {
+      "title": "Tên",
+      "field": "ten",
+      "kind": "strong"
+    },
+    {
+      "title": "Địa chỉ",
+      "field": "diaChi"
+    },
+    {
+      "title": "Điện thoại",
+      "field": "dienThoai"
+    },
+    {
+      "title": "Tình trạng",
+      "field": "trangThai",
+      "kind": "toggle",
+      "align": "center"
+    },
+    {
+      "title": "Chỉnh sửa",
+      "field": "",
+      "kind": "actions",
+      "align": "center",
+      "actions": [
+        "edit",
+        "delete"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "stt": 1,
+      "ma": "PMC",
+      "ten": "Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)",
+      "diaChi": "Hà Nội",
+      "dienThoai": "024 3xxx xxxx",
+      "trangThai": true
+    }
+  ],
+  "total": 1,
+  "form": {
+    "title": "Thêm mới",
+    "saveFirst": true,
+    "wide": false,
+    "sections": [
+      {
+        "title": "",
+        "fields": [
+          {
+            "label": "Mã",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 10 ký tự"
+          },
+          {
+            "label": "Tên",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 100 ký tự"
+          },
+          {
+            "label": "Điện thoại",
+            "required": true,
+            "type": "text",
+            "span": 2,
+            "hint": "Tối đa 20 ký tự"
+          },
+          {
+            "label": "Vị trí",
+            "type": "number",
+            "span": 2,
+            "hint": "Số nguyên dương < 32767"
+          },
+          {
+            "label": "Địa chỉ",
+            "type": "text",
+            "span": 4,
+            "hint": "Tối đa 100 ký tự"
+          }
+        ]
+      }
+    ]
+  }
+};
 
 </script>
 <script src="../shared/page.js"></script>
