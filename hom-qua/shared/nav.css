@@ -102,3 +102,10 @@
 #app-sidebar .sb-link.disabled { color: #A8B1BF !important; cursor: default; }
 #app-sidebar .sb-link.disabled:hover { background: none; color: #A8B1BF !important; }
 #app-sidebar .sb-link.disabled .ic { color: #C3CAD5 !important; }
+/* FIX-CARET: mũi tên/icon menu phải dùng font biểu tượng (không bị quy tắc font dự phòng ghi đè) */
+html body #app-sidebar .caret, html body #app-sidebar .ic, html body #app-sidebar .chev {
+  font-family: 'Material Symbols Outlined' !important; font-weight: 400; font-style: normal;
+  letter-spacing: normal; text-transform: none; white-space: nowrap; direction: ltr;
+  -webkit-font-feature-settings: 'liga'; font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased;
+}
+html body #app-sidebar .caret { flex: 0 0 22px; width: 22px; overflow: hidden; font-size: 22px; }
