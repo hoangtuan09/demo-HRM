@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Danh mục Tôn giáo — HRM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../shared/tw-config.js"></script>
+<link rel="stylesheet" href="../shared/nav.css"/>
+<link rel="stylesheet" href="../shared/fix.css"/>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+<aside id="app-sidebar" data-mode="fixed" data-old-w="256"></aside>
+<div class="pl-64"><div id="page-root"></div></div>
+<script>
+window.HRM_PAGE = {
+  search: "Tìm kiếm...",
+  breadcrumb: ["Bàn làm việc", "Danh mục Tôn giáo"],
+  title: "Danh mục Tôn giáo",
+  headerActions: [ { label: "Thêm mới", icon: "add", primary: true } ],
+  filters: [ { label: "", type: "search", placeholder: "Tìm kiếm", width: "w-72" } ],
+  columns: [
+    { title: "STT", field: "stt", align: "center", width: 70 },
+    { title: "Mã", field: "ma", kind: "link" },
+    { title: "Tên", field: "ten", kind: "strong" },
+    { title: "Chỉnh sửa", field: "", kind: "actions", align: "center", actions: ["edit", "delete"] }
+  ],
+  rows: [
+    { stt: 1, ma: "TG001", ten: "Không" },
+    { stt: 2, ma: "TG002", ten: "Phật giáo" },
+    { stt: 3, ma: "TG003", ten: "Công giáo" },
+    { stt: 4, ma: "TG004", ten: "Tin Lành" },
+    { stt: 5, ma: "TG005", ten: "Cao Đài" },
+    { stt: 6, ma: "TG006", ten: "Hòa Hảo" }
+  ],
+  total: 6,
+  form: {
+    title: "Thêm mới", saveFirst: true, wide: false,
+    sections: [ { title: "", fields: [
+      { label: "Mã", required: true, type: "text", span: 1, value: "TG007", hint: "Tối đa 10 ký tự" },
+      { label: "Tên", required: true, type: "text", span: 3, hint: "Tối đa 100 ký tự" }
+    ] } ]
+  }
+};
+</script>
+<script src="../shared/page.js"></script>
+<script src="../shared/nav.js"></script>
+</body>
+</html>

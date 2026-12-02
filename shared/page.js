@@ -182,8 +182,11 @@
       '<button type="button" data-close-form class="w-8 h-8 inline-flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-container-high">' + icon('close', 'text-[20px]') + '</button></div>' +
       '<div class="flex-1 overflow-y-auto px-6 py-5">' + secs + '</div>' +
       '<div class="flex items-center justify-end gap-2 px-6 py-4 border-t border-surface-container">' +
-      '<button type="button" data-close-form class="h-[38px] px-space-lg rounded-lg ' + SECBTN + ' font-label-md">Thoát</button>' +
-      '<button type="button" data-close-form class="h-[38px] px-space-xl rounded-lg ' + PRIMARY + ' font-label-md inline-flex items-center gap-1.5">' + icon('save', 'text-[18px]') + (F.saveLabel || 'Lưu dữ liệu') + '</button></div></div></div>';
+      (function () {
+        var exit = '<button type="button" data-close-form class="h-[38px] px-space-lg rounded-lg ' + SECBTN + ' font-label-md inline-flex items-center gap-1.5">' + (F.saveFirst ? icon('undo', 'text-[18px] text-secondary') : '') + 'Thoát</button>';
+        var save = '<button type="button" data-close-form class="h-[38px] px-space-xl rounded-lg ' + PRIMARY + ' font-label-md inline-flex items-center gap-1.5">' + icon('save', 'text-[18px]') + (F.saveLabel || 'Lưu dữ liệu') + '</button>';
+        return F.saveFirst ? (save + exit) : (exit + save);   // saveFirst: đúng thứ tự bản gốc "Lưu dữ liệu" rồi "Thoát"
+      })() + '</div></div></div>';
   }
   function bindForm() {
     var m = document.getElementById('hrm-form-modal'); if (!m) return;

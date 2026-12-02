@@ -80,6 +80,13 @@
 
   /* ---------- Bảng dữ liệu ---------- */
   function table() {
+    // Báo cáo mà cột do server sinh từ cấu hình (HT_SQL) → không có cột trong mã nguồn, không dựng cột "đại diện"
+    if (P.serverColumns) {
+      return '<div class="bg-surface-container-lowest rounded-xl border border-dashed border-outline-variant shadow-sm px-space-lg py-12 flex flex-col items-center text-center gap-3">' +
+        '<span class="w-14 h-14 rounded-xl bg-primary-container/10 text-primary flex items-center justify-center">' + icon('table_chart', 'text-[30px]') + '</span>' +
+        '<div class="font-headline-sm text-headline-sm text-on-surface">Bảng kết quả báo cáo</div>' +
+        '<p class="max-w-xl font-body-sm text-body-sm text-on-surface-variant">Bảng được hiển thị sau khi lọc dữ liệu. Các cột của báo cáo này do cấu hình báo cáo (mã <b class="text-on-surface">' + esc(P.serverColumns) + '</b>) sinh ra từ cơ sở dữ liệu, không nằm trong mã nguồn nên chưa vẽ cột mẫu.</p></div>';
+    }
     var cols = P.columns || [];
     var hasGroup = cols.some(function (c) { return c.group; });
     var thCls = 'px-3 py-2.5 font-label-sm text-label-sm uppercase tracking-wide text-on-surface-variant whitespace-nowrap bg-surface-container-low';
@@ -175,8 +182,11 @@
       '<button type="button" data-close-form class="w-8 h-8 inline-flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-container-high">' + icon('close', 'text-[20px]') + '</button></div>' +
       '<div class="flex-1 overflow-y-auto px-6 py-5">' + secs + '</div>' +
       '<div class="flex items-center justify-end gap-2 px-6 py-4 border-t border-surface-container">' +
-      '<button type="button" data-close-form class="h-[38px] px-space-lg rounded-lg ' + SECBTN + ' font-label-md">Thoát</button>' +
-      '<button type="button" data-close-form class="h-[38px] px-space-xl rounded-lg ' + PRIMARY + ' font-label-md inline-flex items-center gap-1.5">' + icon('save', 'text-[18px]') + (F.saveLabel || 'Lưu dữ liệu') + '</button></div></div></div>';
+      (function () {
+        var exit = '<button type="button" data-close-form class="h-[38px] px-space-lg rounded-lg ' + SECBTN + ' font-label-md inline-flex items-center gap-1.5">' + (F.saveFirst ? icon('undo', 'text-[18px] text-secondary') : '') + 'Thoát</button>';
+        var save = '<button type="button" data-close-form class="h-[38px] px-space-xl rounded-lg ' + PRIMARY + ' font-label-md inline-flex items-center gap-1.5">' + icon('save', 'text-[18px]') + (F.saveLabel || 'Lưu dữ liệu') + '</button>';
+        return F.saveFirst ? (save + exit) : (exit + save);   // saveFirst: đúng thứ tự bản gốc "Lưu dữ liệu" rồi "Thoát"
+      })() + '</div></div></div>';
   }
   function bindForm() {
     var m = document.getElementById('hrm-form-modal'); if (!m) return;

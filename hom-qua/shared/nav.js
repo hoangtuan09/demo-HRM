@@ -30,28 +30,28 @@
       P('Danh mục', [
         P('Danh mục Công việc', [
           L('Chức vụ', '08-danh-muc/chuc-vu.html'),
-          L('Nhóm dự án', null),
-          L('Nghề nghiệp', null),
+          L('Nhóm dự án', '08-danh-muc/nhom-du-an.html'),
+          L('Nghề nghiệp', '08-danh-muc/nghe-nghiep.html'),
           L('Làm thêm giờ', '08-danh-muc/loai-lam-them.html')
         ]),
         P('Danh mục Đào tạo', [
-          L('Hệ đào tạo', null), L('Trường đào tạo', null), L('Học vấn', null), L('Học vị', null), L('Loại bằng', null),
-          L('Chuyên ngành', null), L('Chứng chỉ', null), L('Ngoại ngữ', null), L('Xếp loại đào tạo', null)
+          L('Hệ đào tạo', '08-danh-muc/he-dao-tao.html'), L('Trường đào tạo', '08-danh-muc/truong-dao-tao.html'), L('Học vấn', '08-danh-muc/hoc-van.html'), L('Học vị', '08-danh-muc/hoc-vi.html'), L('Loại bằng', '08-danh-muc/loai-bang.html'),
+          L('Chuyên ngành', '08-danh-muc/chuyen-nganh.html'), L('Chứng chỉ', '08-danh-muc/chung-chi.html'), L('Ngoại ngữ', '08-danh-muc/ngoai-ngu.html'), L('Xếp loại đào tạo', '08-danh-muc/xep-loai-dao-tao.html')
         ]),
         P('Danh mục Địa lý', [
-          L('Quốc gia', null),
+          L('Quốc gia', '08-danh-muc/quoc-gia.html'),
           L('Khu vực', '08-danh-muc/khu-vuc.html'),
           L('Địa lý', '08-danh-muc/dia-ly-hanh-chinh.html'),
           L('Bệnh viện', '08-danh-muc/benh-vien.html'),
-          L('Ngân hàng', null)
+          L('Ngân hàng', '08-danh-muc/ngan-hang.html')
         ]),
         P('Tôn giáo, Chính trị', [
-          L('Đối tượng', null), L('Chính trị', null), L('Dân tộc', null), L('Tôn giáo', null), L('Quan hệ', null)
+          L('Đối tượng', '08-danh-muc/doi-tuong.html'), L('Chính trị', '08-danh-muc/chinh-tri.html'), L('Dân tộc', '08-danh-muc/dan-toc.html'), L('Tôn giáo', '08-danh-muc/ton-giao.html'), L('Quan hệ', '08-danh-muc/quan-he.html')
         ]),
         P('Hợp đồng, Quyết định', [
           L('Hợp đồng lao động', null),
           L('Loại quyết định', '08-danh-muc/loai-quyet-dinh.html'),
-          L('Cấp quyết định', null),
+          L('Cấp quyết định', '08-danh-muc/cap-quyet-dinh.html'),
           L('Ngạch lương', '08-danh-muc/ngach-bac-luong.html')
         ])
       ], 'menu'),
