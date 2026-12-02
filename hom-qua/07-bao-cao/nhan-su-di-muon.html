@@ -17,24 +17,18 @@
 <aside id="app-sidebar" data-mode="fixed" data-old-w="256"></aside>
 <div class="pl-64"><div id="page-root"></div></div>
 <script>
+var MONTHS = ["1","2","3","4","5","6","7","8","9","10","11","12"];
+var YEARS = ["2017","2018","2019","2020","2021","2022","2023","2024","2025","2026","2027"];
+var FDV = { label: "Đơn vị", type: "select", required: true, options: ["Toàn bộ...", "BQL Tòa nhà Keangnam", "BQL Tòa Handico", "TTTM Indochina"] };
+var FPB = { label: "Phòng ban/Dự án", type: "select", options: ["Toàn bộ...", "Phòng Kỹ thuật", "Phòng Vận hành", "Phòng CSKH"] };
+var FBP = { label: "Bộ phận", type: "select", options: ["Toàn bộ...", "Tổ Kỹ thuật", "Tổ Vận hành", "Tổ CSKH"] };
+var FTHANG = { label: "Tháng", type: "select", options: MONTHS, value: "12" };
+var FNAM = { label: "Năm", type: "select", options: YEARS, value: "2026" };
 window.HRM_PAGE = {
   search: "Tìm kiếm báo cáo, nhân sự, phòng ban...",
-  breadcrumb: ["Báo cáo", "Nhân sự đi muộn"],
+  breadcrumb: ["Bàn làm việc", "Tổng hợp nhân sự đi muộn"],
   title: "Tổng hợp nhân sự đi muộn",
-  desc: "Danh sách các lượt đi muộn/về sớm so với giờ tính công trong kỳ, kèm thời gian cho phép và lý do giải trình.",
-  stats: [
-    { label: "Số lượt đi muộn", value: "37", sub: "lượt trong tháng", icon: "schedule", tone: "warning" },
-    { label: "Số CBNV đi muộn", value: "19", sub: "người có vi phạm giờ", icon: "groups", tone: "primary" },
-    { label: "Số lượt về sớm", value: "12", sub: "lượt trong tháng", icon: "logout", tone: "info" },
-    { label: "Tổng phút đi muộn", value: "624", sub: "phút trong tháng", icon: "timer", tone: "danger" }
-  ],
-  filters: [
-    { label: "Tháng", type: "select", options: ["Tháng 11", "Tháng 10", "Tháng 9", "Tháng 8", "Tháng 7", "Tháng 6", "Tháng 5", "Tháng 4", "Tháng 3", "Tháng 2", "Tháng 1", "Tháng 12"] },
-    { label: "Năm", type: "select", options: ["2025", "2024", "2023"] },
-    { label: "Đơn vị", type: "select", options: ["BQL Tòa nhà Keangnam", "BQL Tòa Handico", "TTTM Indochina"], required: true },
-    { label: "Phòng ban/Dự án", type: "select", options: ["Tất cả phòng ban"] },
-    { label: "Bộ phận", type: "select", options: ["Tất cả bộ phận"] }
-  ],
+  filters: [FTHANG, FNAM, FDV, FPB, FBP],
   columns: [
     { title: "STT", field: "stt", group: "Thông tin nhân sự", align: "center", width: 60 },
     { title: "Mã nhân sự", field: "ma", group: "Thông tin nhân sự", kind: "link" },
@@ -51,13 +45,13 @@ window.HRM_PAGE = {
     { title: "Lý do", field: "lyDo" }
   ],
   rows: [
-    { stt: 1, ma: "NV0001", ten: "Nguyễn Văn An", bp: "Tổ Kỹ thuật", cv: "Trưởng phòng", ngay: "03/11/2025", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:18", gioRa: "17:30", lyDo: "Tắc đường" },
-    { stt: 2, ma: "NV0045", ten: "Lê Hoàng Cường", bp: "Tổ Vận hành", cv: "Giám sát", ngay: "05/11/2025", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:25", gioRa: "17:30", lyDo: "Đưa con đi học" },
-    { stt: 3, ma: "NV0088", ten: "Vũ Thanh Thảo", bp: "Tổ CSKH", cv: "Chuyên viên", ngay: "07/11/2025", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:12", gioRa: "17:15", lyDo: "Việc gia đình" },
-    { stt: 4, ma: "NV0132", ten: "Hoàng Minh Đức", bp: "Tổ Lễ tân", cv: "Nhân viên", ngay: "11/11/2025", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:40", gioRa: "17:30", lyDo: "Hỏng xe" },
-    { stt: 5, ma: "NV0177", ten: "Bùi Văn Phong", bp: "Tổ An ninh", cv: "Kỹ thuật viên", ngay: "14/11/2025", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:20", gioRa: "17:30", lyDo: "Khám bệnh" }
+    { stt: 1, ma: "NV0001", ten: "Nguyễn Văn An", bp: "Tổ Kỹ thuật", cv: "Trưởng phòng", ngay: "03/12/2026", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:18", gioRa: "17:30", lyDo: "Tắc đường" },
+    { stt: 2, ma: "NV0045", ten: "Lê Hoàng Cường", bp: "Tổ Vận hành", cv: "Giám sát", ngay: "05/12/2026", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:25", gioRa: "17:30", lyDo: "Đưa con đi học" },
+    { stt: 3, ma: "NV0088", ten: "Vũ Thanh Thảo", bp: "Tổ CSKH", cv: "Chuyên viên", ngay: "07/12/2026", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:12", gioRa: "17:15", lyDo: "Việc gia đình" },
+    { stt: 4, ma: "NV0132", ten: "Hoàng Minh Đức", bp: "Tổ Lễ tân", cv: "Nhân viên", ngay: "11/12/2026", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:40", gioRa: "17:30", lyDo: "Hỏng xe" },
+    { stt: 5, ma: "NV0177", ten: "Bùi Văn Phong", bp: "Tổ An ninh", cv: "Kỹ thuật viên", ngay: "14/12/2026", tgBatDau: "08:00", tgKetThuc: "17:30", cpDiMuon: 5, cpVeSom: 5, gioVao: "08:20", gioRa: "17:30", lyDo: "Khám bệnh" }
   ],
-  total: 37,
+  total: 5,
   toolbar: [
     { label: "Lọc dữ liệu", icon: "filter_alt", kind: "find" },
     { label: "Xuất Excel", icon: "file_download", kind: "export" }

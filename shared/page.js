@@ -71,7 +71,7 @@
       var inp;
       if (f.type === 'search') inp = '<div class="relative">' + icon('search', 'absolute left-2.5 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant') + '<input class="' + ctrl + ' pl-9 ' + (f.width || 'w-64') + '" placeholder="' + esc(f.placeholder || '') + '"/></div>';
       else if (f.type === 'date') inp = '<input class="' + ctrl + ' ' + (f.width || '') + '" value="' + esc(f.value || '') + '"/>';
-      else { var opts = (f.options || [f.value || 'Tất cả']).map(function (o) { return '<option>' + esc(o) + '</option>'; }).join(''); inp = '<select class="' + ctrl + ' ' + (f.width || '') + ' cursor-pointer appearance-none pr-8">' + opts + '</select>'; }
+      else { var opts = (f.options || [f.value || 'Tất cả']).map(function (o) { return '<option' + (f.value !== undefined && o === f.value ? ' selected' : '') + '>' + esc(o) + '</option>'; }).join(''); inp = '<select class="' + ctrl + ' ' + (f.width || '') + ' cursor-pointer appearance-none pr-8">' + opts + '</select>'; }
       return '<div class="flex items-center gap-2">' + lbl + inp + '</div>';
     }).join('');
     var gear = P.gear ? '<div class="relative"><button class="h-[38px] w-[38px] inline-flex items-center justify-center rounded-lg ' + SECBTN + '" type="button">' + icon('settings', 'text-[20px] text-secondary') + '</button></div>' : '';

@@ -11,8 +11,8 @@
 <h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Gán ca làm việc</h1>
 <!-- Bộ lọc -->
 <section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-wrap items-center gap-6">
-<div class="flex items-center gap-3"><label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Đơn vị</label><select class="h-[38px] px-3 min-w-[260px] bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container/30"><option selected>Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)</option><option>Chi nhánh TP. Hồ Chí Minh - PMC</option></select></div>
-<div class="flex items-center gap-3"><label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Ca làm việc</label><select class="h-[38px] px-3 min-w-[260px] bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container/30"><option selected>Ca Sáng</option><option>Ca Chiều</option><option>Ca Đêm</option><option>Ca Hành chính</option></select></div>
+<div class="flex items-center gap-3"><label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Đơn vị</label><select class="h-[38px] px-3 min-w-[260px] bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container/30"><option>Toàn bộ đơn vị</option><option selected>Công ty CP Quản lý và Khai thác tòa nhà VNPT (PMC)</option><option>Chi nhánh TP. Hồ Chí Minh - PMC</option></select></div>
+<div class="flex items-center gap-3"><label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Ca làm việc</label><select class="h-[38px] px-3 min-w-[260px] bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container/30"><option>Toàn bộ ca làm việc</option><option selected>Ca Sáng</option><option>Ca Chiều</option><option>Ca Đêm</option><option>Ca Hành chính</option></select></div>
 </section>
 <!-- Hai danh sách -->
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
@@ -23,7 +23,7 @@
 <input class="h-[36px] w-44 px-3 bg-surface-container-lowest rounded-lg text-body-md font-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/30" placeholder="Tìm kiếm" type="text"/>
 <label class="flex items-center gap-1.5 font-body-md text-body-md text-on-surface"><input checked="" name="loaiGanCa" type="radio"/><span>Ca Phòng ban/Dự án</span></label>
 <label class="flex items-center gap-1.5 font-body-md text-body-md text-on-surface"><input name="loaiGanCa" type="radio"/><span>Ca nhân sự</span></label>
-<span class="ml-auto font-caption text-caption text-on-surface-variant">5</span>
+<span class="ml-auto font-caption text-caption text-on-surface-variant">Tổng: 5</span>
 </div>
 </div>
 <div class="flex flex-col divide-y divide-surface-container-high min-h-[320px]" id="assignedStaffList">
@@ -39,7 +39,7 @@
 <h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2"><span class="material-symbols-outlined text-[20px] text-primary">assignment</span>Danh sách chưa gán ca làm việc</h2>
 <div class="flex flex-wrap items-center gap-4">
 <input class="h-[36px] w-44 px-3 bg-surface-container-lowest rounded-lg text-body-md font-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/30" placeholder="Tìm kiếm" type="text"/>
-<span class="font-caption text-caption text-on-surface-variant">6</span>
+<span class="font-caption text-caption text-on-surface-variant">Tổng: 6</span>
 <label class="flex items-center gap-1.5 font-body-md text-body-md text-on-surface"><input id="chkChuaThuocNhom" type="checkbox"/><span>Chưa thuộc nhóm</span></label>
 </div>
 </div>
@@ -52,39 +52,6 @@
 <div class="flex items-center px-3 py-2 cursor-grab hover:bg-surface-container-low transition-colors"><div class="w-24 font-label-md text-label-md text-primary">NV0442</div><div class="flex-1 font-body-md text-body-md text-on-surface">Lê Phương Thảo <span class="text-on-surface-variant">(Ca Hành chính)</span></div></div>
 </div>
 </section>
-</div>
-<!-- Operational Insights / Shift Summary Card Mosaic -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-center gap-4">
-<div class="w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">timelapse</span>
-</div>
-<div>
-<div class="font-caption text-caption text-on-surface-variant">Quy chuẩn giờ làm</div>
-<div class="font-headline-sm text-headline-sm text-on-surface mt-0.5">08 giờ / Ca liên tục</div>
-<div class="font-caption text-caption text-primary mt-0.5">Nghỉ giữa ca 45 phút luân phiên</div>
-</div>
-</div>
-<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-center gap-4">
-<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">verified_user</span>
-</div>
-<div>
-<div class="font-caption text-caption text-on-surface-variant">Chứng chỉ An toàn Tòa nhà</div>
-<div class="font-headline-sm text-headline-sm text-on-surface mt-0.5">100% Đạt tiêu chuẩn</div>
-<div class="font-caption text-caption text-on-surface-variant mt-0.5">Có 4 nhân sự bậc chuyên gia PCCC</div>
-</div>
-</div>
-<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-center gap-4">
-<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">published_with_changes</span>
-</div>
-<div>
-<div class="font-caption text-caption text-on-surface-variant">Chế độ xoay ca</div>
-<div class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Chu kỳ 7 ngày / Lần</div>
-<div class="font-caption text-caption text-on-surface-variant mt-0.5">Lần xoay kế tiếp: 08/03/2026</div>
-</div>
-</div>
 </div>
 </div>
 <script>
